@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Listening booth · claudia.locker × DECKWAVE.FM</title>
+<link rel="stylesheet" href="player.css">
+<body>
+<header><a href="../index.html" target="_top">claudia<span>.</span>locker</a><i>×</i><a href="https://deckwave.fm/" target="_blank" rel="noopener noreferrer">DECKWAVE.FM</a></header>
+<main>
+ <section class="cab">
+  <div class="tag"><i id="lamp"></i><span id="kind">LISTENING BOOTH</span><b id="code"></b></div>
+  <h1 id="title">One moment…</h1>
+  <p id="by"></p>
+  <div id="transport">
+   <button id="go" disabled>Play</button><button id="stop" disabled>Stop</button>
+   <output id="clock" aria-live="off">0:00</output>
+   <label id="gain">Vol <input id="vol" type="range" min="0" max="100" value="70" aria-label="Player volume"></label>
+  </div>
+  <progress max="1" value="0" aria-label="Song progress"></progress>
+  <div class="signal"><div role="status" id="status">Finding the record…</div><b id="bpm"></b></div>
+ </section>
+ <div id="tools"><button id="file">Choose local audio</button><input hidden type="file" id="pick" multiple accept=".mp3,.wav,.m4a,.ogg,.aac,.opus,audio/*"><a id="watch" target="_blank" rel="noopener noreferrer">Visit the original ↗</a></div>
+ <div id="policy">Local files stay in your browser.</div>
+ <section id="playlist"><h2>HOUSE SINGLES</h2><nav aria-label="House singles"></nav></section>
+ <div id="trace"></div>
+ <div id="meters"></div>
+ <div class="bottom"><button id="motion" aria-pressed="true">Meters on</button><a href="credits.html" target="_blank" rel="noopener">Credits &amp; source</a></div>
+</main>
+<script defer src="assets/deckwave.js"></script><script defer src="assets/deckwave-visuals.js"></script><script defer src="player.js"></script>
+</body></html>
