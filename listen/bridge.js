@@ -16,7 +16,7 @@
     const id = u.hostname==='youtu.be' ? u.pathname.slice(1) : u.hostname==='www.youtube.com' ? u.searchParams.get('v') : '';
     if (!id || !/^[\w-]{11}$/.test(id)) continue;
     const slot = a.closest('h4').parentElement;
-    slot.append(link(id, id===bell?'Play local copy':'Play local copy',a.textContent));
+    slot.append(link(id, 'Play local copy',a.textContent));
   }
   const spot = document.querySelector('#bell-spot');
   const booth = document.querySelector('.bell-listen');
@@ -27,8 +27,8 @@
     spot.parentNode.insertBefore(button,spot.nextSibling);
   } else if (booth) {
     booth.insertAdjacentElement('beforebegin',link(bell,'Play local copy'));
-  } else if (by && /\/(?:astra-bell-deckwave|deckwave|deckwave--astra-bell)\.html$/.test(location.pathname)) {
-    by.insertAdjacentElement('afterend',link(bell,'Play local copy in Deckwave'));
+  } else if (by && !document.querySelector('.v2-film-id') && /\/deckwave--(?:astra-bell|citywalker)\.html$/.test(location.pathname)) {
+    by.insertAdjacentElement('afterend',link(location.pathname.includes('citywalker')?'XWq-simOvvs':bell,'Play local copy'));
   }
   if (!window.HTMLDialogElement) return;
   document.addEventListener('click', e=>{
