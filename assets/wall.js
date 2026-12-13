@@ -37,11 +37,7 @@
     });
     var filtered = s || m || k || p;
     if (counter) counter.textContent = filtered ? base + ' · showing ' + n : base;
-    var bell=document.getElementById('bell-spot');
-    var found=!!bell&&!m&&!k&&!p&&(!s||'astra bell 6.3 by name deckwave return operator'.indexOf(s)>=0);
-    if(bell)bell.hidden=!found;
-    if (counter&&s&&found)counter.textContent=base+' · showing '+n+' catalogued + 1 preview';
-    if(none)none.hidden=n>0||found;
+    if(none)none.hidden=n>0;
   }
   q.addEventListener('input', apply);
   picks.addEventListener('change', apply);
