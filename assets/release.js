@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 const $ = id => document.getElementById(id);
-const form=$('release'), channels=['youtube.com','www.youtube.com','m.youtube.com','music.youtube.com'];
+const form=$('release');
 const rights={footage:'picture',song:'song and sung lyrics',master:'recording',text:'short text quotes'};
 const shows={takeouts:'Claudia Takeouts',ear:'THE EAR'};
 const local=['127.0.0.1','localhost','[::1]'].includes(location.hostname);
@@ -11,41 +11,9 @@ const today=()=>new Date().toISOString().slice(0,10);
 const clean=id=>$(id).value.trim();
 const choices=map=>Object.keys(map).filter(key=>$(key).checked).map(key=>map[key]);
 const show=(id,text)=>{$(id).textContent=text};
-const videoID=/^[A-Za-z0-9_-]{11}$/;
-const channelID=/^UC[\w-]{22}$/;
-const handle=/^@[\p{L}\p{M}\p{N}_.·-]{1,60}$/u;
 let whole=false, requestId='', pending=false, download='', date=today();
-function address(value){
- if(!value || /[\s\\]/.test(value))return null;
- try{
-  const u=new URL(/^https?:\/\//i.test(value)?value:'https://'+value);
-  if(u.port||u.username||u.password)return null;
-  return u;
- }catch{return null}
-}
-function video(s){
- if(videoID.test(s))return s;
- const u=address(s);
- if(!u)return '';
- let id='';
- if(['youtu.be','www.youtu.be'].includes(u.hostname))id=u.pathname.match(/^\/([\w-]+)\/?$/)?.[1];
- if(channels.includes(u.hostname)){
-  if(/^\/watch\/?$/.test(u.pathname))id=u.searchParams.getAll('v').length===1?u.searchParams.get('v'):'';
-  else id=u.pathname.match(/^\/(?:live|shorts|embed)\/([\w-]+)\/?$/)?.[1];
- }
- return id&&videoID.test(id)?id:'';
-}
-function channel(s){
- if(handle.test(s))return s;
- if(channelID.test(s))return 'channel/'+s;
- const u=address(s);
- if(!u||!channels.includes(u.hostname))return '';
- try{
-  const p=decodeURIComponent(u.pathname).replace(/\/$/,'').replace(/\/(?:videos|shorts|featured|streams|playlists|about)$/,'').slice(1);
-  if(handle.test(p)||(p.startsWith('channel/')&&channelID.test(p.slice(8))))return p;
- }catch{}
- return '';
-}
+const video=s=>window.releaseSource.parse(s).video||'';
+const channel=s=>window.releaseSource.parse(s).channel||'';
 function read(){
  const tokens=clean('videos').split(/[\s,]+/).filter(Boolean);
  const ids=[...new Set(tokens.map(video))];
@@ -166,7 +134,8 @@ $('inputs').disabled=false;
 if(local)show('send','Test locally · no live delivery');
 const prefill=new URLSearchParams(location.hash.slice(1));
 const id=prefill.get('video')||'', account=prefill.get('channel')||'';
-if(videoID.test(id))$('videos').value=id;
+if(video(id))$('videos').value=video(id);
 else if(channel(account)){whole=true;$('channel').value=account}
+else if(account.startsWith('channel/')&&channel('/'+account)){whole=true;$('channel').value='https://www.youtube.com/'+account}
 render();
 })();
