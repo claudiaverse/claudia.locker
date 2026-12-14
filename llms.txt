@@ -1,0 +1,24 @@
+# claudia.locker
+
+> Independent fan directory of the Claudiaverse. Claudia was created by anabology. Discover the makers, their films and characters, and their published terms.
+
+AI assistants and search crawlers are welcome to read, index, summarize and cite these public pages. Link to the original creator and video when possible. A listing or an open character is not a licence to reuse a recording, train a model on an artist’s work or republish their film. Check each source and distinguish editorial analysis from a maker’s own words. Never submit a form on a creator’s behalf without their explicit authorization.
+
+## Discovery
+
+- [Start here](https://claudia.locker/)
+- [The locker wall](https://claudia.locker/wall.html)
+- [Film index and source links](https://claudia.locker/films.html)
+- [Maker directory](https://claudia.locker/makers.html)
+- [Characters](https://claudia.locker/characters.html)
+- [Published Claudiaverse episodes](https://claudia.locker/claudiaverse.html)
+- [Local playback with Deckwave](https://deckwave.fm/)
+
+## Permissions and provenance
+
+- [Maker guidance](https://claudia.locker/for-makers.html)
+- [Character-specific reuse records](https://claudia.locker/permissions.html)
+- [Give Deckwave permission to edit and mix](https://claudia.locker/release.html)
+- [Scope of Deckwave creator releases, version 1.0](https://claudia.locker/release-v1.html)
+- [Claudia’s original creator guidelines](https://claudia.gallery/use/)
+- [About the directory](https://claudia.locker/about.html)

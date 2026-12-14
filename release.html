@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Creator release · In the mix — claudia.locker</title>
+<meta name="description" content="Let Deckwave remix selected YouTube videos or a channel. Choose the rights and copy a public description or sign privately.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/launch.css"><script defer src="assets/fallback.js"></script><link rel="stylesheet" href="assets/marquee.css"><script defer src="assets/nav.js"></script><link rel="stylesheet" href="assets/release.css"><script defer src="assets/release.js"></script></head>
+<body class="release">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>claudia<span class="dot">.</span>locker</a>
+ <nav aria-label="Site"><a href="wall.html">The wall</a><a href="films.html">Films</a><a href="makers.html">Makers</a><a href="characters.html">Characters</a><a href="permissions.html">Permissions</a><details class="more"><summary>Explore</summary><div><a href="cast.html">Supporting cast</a><a href="themes.html">Themes</a><a href="stats.html">Numbers</a><a href="x.html">Films on X</a><a href="build.html">How it works</a><a href="timeline.html">Timeline</a><a href="claudia.html">Claudia herself</a><a href="claudiaverse.html">Claudiaverse</a><a href="about.html">About</a><a href="for-makers.html" aria-current="page">For makers</a><a href="request.html">Private requests</a></div></details></nav>
+ <a class="gchip" href="https://claudia.gallery/" rel="noopener">fan directory <span>· unofficial</span> <b>claudia.gallery ↗</b></a></header>
+<main id="main">
+<section class="rl-hero">
+<div><p class="rl-cap"><a href="for-makers.html">For makers</a>　/　Creator release</p>
+<h1>In the <em>mix.</em></h1>
+<p class="rl-intro">Let Deckwave cut your footage into a chorus, bring your bassline under another artist, or play the whole video. You pick what’s in.</p>
+</div>
+<div class="cassette" aria-hidden="true"><div class="paper-strip"><b>A</b><i id="tape">Claudia Takeouts</i><span>STEREO</span></div><div class="spool"><i></i><div></div><i></i></div><div class="tapefoot">D E C K W A V E　 /　 C R E A T O R　 M I X</div></div>
+</section>
+<nav aria-label="Release options" class="rl-bar"><a href="#scope">Choose material ↓</a><a href="#youtube">YouTube wording ↓</a><a href="release-v1.html">Read the terms ↗</a></nav>
+<noscript><p>Enable JavaScript to build your release. The <a href="release-v1.html">terms and YouTube instructions</a> are also available as plain text on a separate page.</p></noscript>
+<form id="release" method="post" action="release.html" autocomplete="off">
+<fieldset id="inputs" disabled>
+<div class="rl-grid"><div class="rl-left">
+<section id="scope" class="rl-step"><h2><span>01</span> Pick the material</h2>
+<div class="rl-tabs" role="group" aria-label="What should this cover?"><button type="button" id="single" aria-pressed="true">One or more videos</button><button type="button" id="entire" aria-pressed="false">Entire channel</button></div>
+<div id="specific">
+<label for="videos">YouTube links or video IDs</label>
+<textarea id="videos" rows="3" maxlength="12000" placeholder="Paste a video or Short link, one per line" spellcheck="false"></textarea>
+<p class="help">Up to 50 videos from the same creator. Links work even if we haven’t listed the film yet.</p>
+<div id="tags"></div>
+</div>
+<div id="broad" hidden>
+<label for="channel">YouTube channel link, channel ID or @handle</label>
+<input id="channel" maxlength="180" placeholder="@YourChannel" spellcheck="false" autocapitalize="off">
+<p class="help">All public uploads on this channel through <span id="today"></span> UTC, including Shorts and work outside the Claudia scene. List exceptions below.</p>
+<label class="tick"><input type="checkbox" id="future"><span>Also include future public uploads<small>Only for uploads where I control the same rights.</small></span></label>
+</div>
+<p class="problem" id="scopeError" role="status"></p>
+<label for="credit">How should we credit you?</label><input id="credit" placeholder="Public artist or channel name" maxlength="90">
+</section>
+<section class="rl-step"><h2><span>02</span> Set the mix</h2>
+<p class="help">Choose every part you can license. We check collaborators, samples, performances and label restrictions separately.</p>
+<div class="rl-tracks">
+<label class="tick"><input id="footage" type="checkbox"><span>Picture<small>Footage and stills</small></span></label>
+<label class="tick"><input id="song" type="checkbox"><span>Song<small>Music and sung lyrics</small></span></label>
+<label class="tick"><input id="master" type="checkbox"><span>Recording<small>Master and performances</small></span></label>
+<label class="tick"><input id="text" type="checkbox"><span>Text<small>Short written quotes</small></span></label>
+</div>
+<p class="help" id="needAudio">To use your music video with its sound, we need picture, song and recording rights.</p>
+<h3>Where may we use it?</h3>
+<label class="tick"><input type="checkbox" id="takeouts"><span>Claudia Takeouts<small>Current and future themed mixes on Deckwave.</small></span></label>
+<label class="tick"><input type="checkbox" id="ear"><span>THE EAR<small>The Claudiaverse anthology special only.</small></span></label>
+<h3>Any special instructions?</h3>
+<p class="help">Excerpts have no fixed time limit. To set your own cap, write it below. Whole works need your separate permission.</p>
+<label class="tick"><input type="checkbox" id="full" disabled><span>Allow complete videos with their songs inside an episode<small>Requires picture, song and recording. No standalone uploads.</small></span></label>
+<label class="tick"><input id="preview" type="checkbox"><span>Send me each cut for written approval before release</span></label>
+<label for="limits">Exclusions and limits <small>Optional · public if you paste the wording on YouTube</small></label>
+<textarea id="limits" maxlength="420" rows="2" placeholder="Example — Exclude the cover of Blue Moon. Use only the first verse of Track 2."></textarea>
+<p class="help">Use titles or IDs. Leave personal information out. If the rights differ by video, make separate releases.</p>
+</section>
+<section class="rl-step" id="confirm"><h2><span>03</span> Review your release</h2>
+<p>For noncommercial episodes on <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave</a>. You keep ownership. We credit you on screen and link the originals. No AI training or commercial licence.</p>
+<p>You can withdraw permission for new uses. Existing episodes made within the grant can stay online. <a href="request.html">Report a problem or withdraw privately.</a></p>
+<details id="agreement"><summary>Full terms · version 1.0</summary><div class="rules">
+<p><b>Who and where.</b> The creator gives the operator of <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave (@deckwave-app)</a> worldwide, nonexclusive, no-fee permission to edit, reproduce, publish and stream the selected material in the selected noncommercial YouTube productions. Claudia Takeouts covers current and future themed mixes. THE EAR is a separate anthology. Only productions named in the grant are included.</p>
+<p><b>What’s covered.</b> A list covers only those video IDs. A channel grant covers that channel’s public uploads, including Shorts, as of the date on the grant, subject to exclusions. Later public uploads require a separate opt-in. We check the channel, dates and rights for each use. A channel name change or transfer grants no rights in another owner’s work.</p>
+<p><b>Which rights.</b> The creator grants only the listed rights they control. Footage includes existing frames and visual performances. Song means the composition and sung lyrics. Recording means the master and recorded performances. Text covers short quotations of lyrics or descriptions. Using a song recording with video requires both song and recording rights. Other owners’ rights need separate clearance. Restrictions in the grant narrow these terms.</p>
+<p><b>Editing and mixing.</b> We may excerpt, cut, crop, sync, crossfade, mix with other artists or narration, change levels, tempo and key, and add captions, credits and meters within the chosen rights. Excerpts have no fixed time limit. A complete video or song, including one reconstructed from clips, requires the complete-video option and all necessary rights. That option covers the complete video with its soundtrack inside an episode only.</p>
+<p><b>Credit and review.</b> We credit the creator on screen as requested and link each original in the description or linked guide. If prior review is selected, we must get written approval of each proposed cut before publishing it. We may contact the creator to confirm identity, permissions or delivery. Please supply an authorized source file separately when asked.</p>
+<p><b>What stays yours.</b> You keep ownership and moral rights. No implied endorsement, standalone reuploads, separate downloads, commercial use, ads by Deckwave, AI training, voice clones, new character art or cover recordings. Deckwave will not monetize these episodes. YouTube may show ads. You authorize only the platform licences required under <a href="https://www.youtube.com/static?template=terms" rel="noopener">YouTube’s terms</a> for the episode, including service promotion, distribution and playback features. No other sublicensing.</p>
+<p><b>Withdrawal.</b> Permission begins when signed and submitted privately or posted by the authorized creator. You can withdraw for any reason through <a href="request.html">private requests</a>. Identify your channel, affected video links and reference if available. We stop relying on the grant for new uses on receipt. Episodes already published within its scope may remain available under the original grant. Editing a description alone may go unnoticed, so please notify us directly.</p>
+<p><b>Disputes.</b> Report missing authority, use outside the agreed scope, missed credit or a broken condition with the episode link and timecode. We review the specific use, correct errors and remove or re-edit material if there’s no lawful basis to keep it. Withdrawal alone does not require an existing episode’s removal. These terms preserve independent legal rights, including applicable fair dealing or fair use. No use automatically qualifies. Directory listings and other agreements remain separate.</p>
+</div>
+</details>
+<p class="rl-note" id="warnings" role="status"></p>
+<label class="tick affirm"><input type="checkbox" id="agree"><span>I control the selected rights or can grant them for the owner. I’ve checked the scope and agree to the <a target="_blank" rel="noopener" href="release-v1.html">v1.0 terms</a>.</span></label>
+</section>
+<section class="rl-step" id="youtube"><h2><span>A</span> Use a YouTube description</h2>
+<p>Or <a href="#private">sign and send privately</a>. Either route uses the choices above.</p>
+<ol class="directions">
+<li>Choose your material and rights above and check the terms. Use a public artist name. Review every word, including any exclusions, before copying.</li>
+<li>Open <a href="https://studio.youtube.com/" rel="noopener" target="_blank">YouTube Studio</a> → <b>Content</b> → the video → <b>Description</b>. Paste the statement below your existing credits and <b>Save</b>. For several IDs, use it on each listed video. For a whole channel, use one public upload on that channel and keep the channel scope in the text.</li>
+<li>Send the public link through <a href="request.html" target="_blank" rel="noopener">private requests</a> so we can verify it. Include a reply email there if you want to approve the cut. We may ask for confirmation or a signed release.</li>
+</ol>
+<p class="help">For Deckwave alone, keep the <a href="https://support.google.com/youtube/answer/2797468?hl=en" rel="noopener">Standard YouTube licence</a>. Creative Commons Attribution also offers reuse to others. The statement doesn’t change YouTube’s settings or clear third-party work. <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Editing help ↗</a></p>
+
+<label for="notice">Your public permission statement</label>
+<textarea rows="8" id="notice" readonly placeholder="Select your material, rights and production above."></textarea>
+<button type="button" id="copy" class="rl-cta">Copy for YouTube</button>
+<p class="outcome" id="copyStatus" role="status"></p>
+</section>
+<section class="rl-step" id="private"><h2><span>B</span> Sign and send privately</h2>
+<p>Only this route asks for contact details. We keep the release in the directory team’s private Cloudflare inbox. Your email, role and signature never go into the public wording.</p>
+<label for="email">Reply email</label><input type="email" maxlength="254" autocomplete="email" id="email" placeholder="For verification or a preview">
+<label for="role">Your role</label><select id="role"><option value="">Choose a role</option><option>Rights holder</option><option>Authorized representative</option></select>
+<label for="signer">Typed signature</label><input id="signer" maxlength="100" placeholder="Your name">
+<label class="tick"><input type="checkbox" id="sign"><span>My typed name is my signature. I intend to grant the permissions shown above.</span></label>
+<button type="submit" id="send" class="rl-cta">Send private release</button><p id="sent" class="outcome" tabindex="-1" role="status"></p>
+<p class="help">We verify who controls the work before relying on a release. Sending this form does not change a public locker record or publish anything.</p>
+</section>
+</div>
+<aside class="slip"><div class="slip-head"><b>Your release</b><span>V1.0</span></div>
+<dl><dt>Material</dt><dd id="material">Choose a video or channel</dd><dt>Credit</dt><dd id="who">—</dd><dt>Rights</dt><dd id="layers">None selected</dd><dt>Productions</dt><dd id="projects">None selected</dd><dt>Use</dt><dd id="extent">Excerpts only</dd><dt>Review</dt><dd id="review">No preview requested</dd><dt id="limhead" hidden>Limits</dt><dd id="limshow" hidden></dd></dl>
+<div class="stub"><span>DECKWAVE</span><b>▶</b><span>NONCOMMERCIAL</span></div>
+<a href="#confirm">Review &amp; share ↓</a></aside>
+</div>
+</fieldset></form>
+<section id="receipt" hidden tabindex="-1" class="rl-step"><p class="rl-cap">Private inbox</p><h2 id="receiptTitle">Release received</h2><p id="ref"></p><button type="button" class="rl-cta" id="save">Save your signed copy</button><p>Keep your reference. For changes or withdrawal, use <a href="request.html">private requests</a>. We’ll check your rights before using the material.</p><a href="release.html">Start a separate release</a></section>
+
+</main>
+<footer class="site-foot">
+  <p class="foot-line">Independent fan directory. Claudia was created by anabology. Every film and character belongs to its maker. <a class="contact" href="request.html">Private corrections and removals</a></p>
+  <p class="foot-links"><a aria-label="claudia.locker is an unofficial fan directory. Visit claudia.gallery for the original work." href="https://claudia.gallery/" rel="noopener">claudia.gallery</a> &#183; <a href="https://claudia.gallery/claudia/" rel="noopener">who she is</a> &#183; <a href="https://claudia.gallery/use/" rel="noopener">the norms for using her</a> &#183; <a href="for-makers.html">for makers: to be listed, corrected or removed</a></p>
+  <p class="small">Built 2026-12-13 21:38 UTC. The catalogue snapshot dates from 10 December 2026. Later additions are included.</p>
+</footer>
+
+</body>
+</html>

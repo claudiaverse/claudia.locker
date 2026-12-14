@@ -5,6 +5,25 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll('#filmindex tbody tr'));
   if (!box || !rows.length) return;
   try {box.value=(new URLSearchParams(location.search).get('q')||'').slice(0,180);} catch(e){}
+  // Keep 822 identical actions out of the tab order until a maker asks for them.
+  const toggle=document.createElement('button');
+  toggle.type='button';toggle.className='btn';toggle.textContent='Select a film for release';
+  toggle.setAttribute('aria-pressed','false');
+  document.querySelector('.filmtools').before(toggle);
+  toggle.addEventListener('click',()=>{
+    const on=toggle.getAttribute('aria-pressed')!=='true';
+    toggle.setAttribute('aria-pressed',String(on));
+    toggle.textContent=on?'Hide release links':'Select a film for release';
+    for(const r of rows){
+      const film=r.querySelector('.ftitle a[id^="v-"]');
+      if(!film)continue;
+      if(!on){r.querySelector('.grant-film')?.remove();continue}
+      const pick=document.createElement('a');pick.className='grant-film contact';
+      pick.href='release.html#video='+film.id.slice(2);pick.textContent='Release this film →';
+      pick.style.display='block';pick.setAttribute('aria-label','Release '+film.textContent);
+      film.after(pick);
+    }
+  });
   function run() {
     var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
     rows.forEach(function (tr) {

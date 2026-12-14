@@ -1,4 +1,18 @@
 (()=>{
+// Only public YouTube identifiers are carried over to the release builder.
+const prefix=document.querySelector('a.brand')?.getAttribute('href')?.startsWith('../')?'../':'';
+function offer(href,label){
+ const link=document.createElement('a');link.href=prefix+'release.html'+href;link.textContent=label;
+ return link;
+}
+const menuBox=document.querySelector('.more div');
+if(menuBox)menuBox.append(offer('','Creator release'));
+const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');
+if(channel && location.pathname.includes('/creator/')){
+ const path=new URL(channel.href).pathname.split('/').filter(Boolean);
+ const key=path[0]?.startsWith('@')?path[0]:path[0]==='channel'?path[1]:'';
+ if(key)channel.after(' · ',offer('#channel='+encodeURIComponent(decodeURIComponent(key)),'Release my channel'));
+}
 const menu=document.querySelector('.more');
 if(!menu)return;
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
