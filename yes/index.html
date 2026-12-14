@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://claudia-locker-requests.frontiervalley.workers.dev; style-src 'self'; script-src 'self'; img-src 'self'">
+<title>Private maker invite · claudia.locker</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="invite.css">
+<script type="module" src="invite.js"></script>
+</head>
+<body>
+<main>
+<header><a href="../" class="brand"><span class="bars" aria-hidden="true">▂▆█▅▃</span> claudia<span>.</span>locker</a><small>Private invite</small></header>
+<section id="gate" role="status"><h1>Maker invite</h1><p id="status">Checking the link on this device…</p>
+<noscript>Turn on JavaScript or reply to the invitation by email.</noscript>
+<p><a href="../release.html">Open the regular release form ↗</a></p></section>
+<section id="invite" hidden>
+<p class="label">Deckwave presents &nbsp; / &nbsp; Claudiaverse</p>
+<h1>Can we play <em>yours?</em></h1>
+<p class="lead"><a id="maker" target="_blank" rel="noreferrer"></a><span id="intro"></span></p>
+<div class="offer">
+<div id="mixLine"><b id="mixTitle">01 &nbsp; The mix</b><p id="mix"></p></div>
+<div id="coverLine"><b>02 &nbsp; One separate cover</b><p id="cover"></p></div>
+</div>
+<p id="credit"></p>
+<p class="fine"><a href="https://www.youtube.com/@deckwave-app" target="_blank" rel="noreferrer">@deckwave-app</a> on YouTube only. Worldwide, nonexclusive, no fee. You keep ownership. We won’t monetize. YouTube may show ads. Withdraw for new uses at any time. Published videos within scope may stay up.</p>
+<p class="fine"><a href="../release-v1.html" target="_blank" rel="noreferrer">Mix terms v1.0 ↗</a><span id="coverTerms"> · The cover is its own permission outside v1.0.</span> <a href="../request.html" target="_blank" rel="noreferrer">Private requests ↗</a></p>
+<fieldset id="controls">
+<legend class="sr">Choose your release</legend>
+<button class="secondary" id="custom" type="button" aria-expanded="false" aria-controls="options">Choose what to allow</button>
+<div id="options" hidden>
+<div class="quick" id="presets">
+<button type="button" id="excerpt">Just the excerpt</button>
+<button type="button" id="songOnly">Both for this song</button>
+<button type="button" id="coverOnly">Just the cover</button>
+</div>
+<label id="coverOpt"><input type="checkbox" id="songCover"><span id="songLabel"></span></label>
+<h2>Mixes</h2>
+<label><input type="checkbox" id="ear"> THE EAR</label>
+<label><input type="checkbox" id="takeouts"> Claudia Takeouts · current and future mixes</label>
+<div id="mixOptions">
+<h2>Source</h2>
+<label><input type="radio" name="source" value="channel" id="channel"> Current public channel</label>
+<label><input type="radio" name="source" value="single" id="single"><span id="track"></span></label>
+<label><input type="radio" name="source" value="clip" id="clip"><span id="clipText"></span></label>
+<h2>Rights I control</h2>
+<label><input type="checkbox" id="picture"> Picture, including frames for the closing roll</label>
+<label><input type="checkbox" id="song"> Song and sung lyrics</label>
+<label><input type="checkbox" id="master"> Recording</label>
+<label><input type="checkbox" id="quotes"> Short, attributed text quotes</label>
+<label><input type="checkbox" id="full"> Allow complete videos inside episodes</label>
+</div>
+<h2>Conditions</h2>
+<label><input type="checkbox" id="preview"> Get my written approval before publishing each cut</label>
+<label class="stack" for="limits">Exclusions, credit changes or other limits</label>
+<textarea id="limits" rows="2" maxlength="450" placeholder="Optional"></textarea>
+<button type="button" id="reset">Restore original offer</button>
+</div>
+<label id="futureLine"><input type="checkbox" id="future"> Include future public uploads in mixes too</label>
+<p id="summary" aria-live="polite"></p>
+<p id="attest" class="fine"></p>
+<button type="button" class="primary" id="send" disabled>Release all</button>
+</fieldset>
+<p id="feedback" role="alert" tabindex="-1"></p>
+<p class="fine">One response per invite. Only the release button sends your choice to Deckwave’s private inbox for review. For a change, a preview or a pass, reply to our email.</p>
+</section>
+<section id="done" hidden tabindex="-1"><p class="label">Private receipt</p><h1>Thank <em>you.</em></h1>
+<p>Your choices reached Deckwave for review. We’ll check rights and credit before use.</p>
+<p id="reference"></p><button class="primary" type="button" id="save">Save my receipt</button>
+<details><summary>Read my choices</summary><pre id="copy"></pre></details>
+<p>Reply to the invitation or <a href="../request.html">contact us privately</a> to make changes.</p></section>
+</main>
+</body>
+</html>
