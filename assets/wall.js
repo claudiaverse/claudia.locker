@@ -25,20 +25,41 @@
     lockers.forEach(function (li) { io.observe(li); });
   }
 
+  const records = lockers.map(li => {
+    const link = li.querySelector('a');
+    return LockerSearch.record(li.querySelector('.tape').textContent, li.querySelector('.sticker').textContent,
+      li.querySelector('.plate').textContent.trim(), link.getAttribute('href'), li.dataset.search);
+  });
+  const decorations = wall.querySelectorAll('.blank, .portal');
+  const clear = document.getElementById('clear-wall');
   function val(name) { var r = document.querySelector('input[name="' + name + '"]:checked'); return r ? r.value : ''; }
   function apply() {
-    var s = (q.value || '').trim().toLowerCase(), m = val('month'), k = val('kind'), p = picks.checked, n = 0;
-    lockers.forEach(function (li) {
-      var ok = (!s || li.getAttribute('data-search').indexOf(s) >= 0) &&
+    var search = LockerSearch.query(q.value), m = val('month'), k = val('kind'), p = picks.checked, n = 0;
+    lockers.forEach(function (li, i) {
+      var ok = LockerSearch.score(records[i], search) >= 0 &&
         (!m || li.getAttribute('data-month') === m) &&
         (!k || li.getAttribute('data-kind') === k) &&
         (!p || li.getAttribute('data-pick') === '1');
       li.hidden = !ok; if (ok) n++;
     });
-    var filtered = s || m || k || p;
+    var filtered = !!(search.q || m || k || p);
+    decorations.forEach(item => { item.hidden = filtered; });
+    wall.hidden = n === 0;
+    clear.hidden = !filtered;
+    if (!n) {
+      const urls = LockerSearch.destinations(q.value);
+      none.querySelector('.search-films').href = urls.films;
+      none.querySelector('.search-terms').href = urls.terms;
+    }
     if (counter) counter.textContent = filtered ? base + ' · showing ' + n : base;
     if(none)none.hidden=n>0;
   }
+  clear.addEventListener('click', () => {
+    q.form.reset();
+    q.value = '';
+    apply();
+    q.focus();
+  });
   q.addEventListener('input', apply);
   picks.addEventListener('change', apply);
   Array.prototype.forEach.call(document.querySelectorAll('input[name="month"], input[name="kind"]'), function (r) { r.addEventListener('change', apply); });

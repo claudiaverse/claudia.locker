@@ -17,7 +17,7 @@
 
 <section class="wall-head">
   <h1>The wall</h1>
-  <p class="lede">Open a door to find the films, credits and reuse terms. Each plate stays with its locker from its first film.</p>
+  <p class="lede">Open a door to find the films, credits and reuse terms. <a href="https://claudiaverse.com/terms/#locker">What’s a locker? ↗</a></p>
   <p class="counter" id="counter" aria-live="polite">195 lockers · 119 makers · 830 titles in the YouTube index</p>
   <form class="controls" role="search" onsubmit="return false">
     <label class="srch"><span>search</span><input id="q" type="search" placeholder="name, maker or plate" autocomplete="off"></label>
@@ -35,9 +35,10 @@
       <label><input type="radio" name="kind" value="standard"> Claudia in the standard look</label>
       <label><input type="radio" name="kind" value="own"> a character of their own</label>
       <label><input type="radio" name="kind" value="noface"> no face</label>
-      <label><input type="radio" name="kind" value="official"> the ten official films</label>
+      <label><input type="radio" name="kind" value="official"> anabology’s originals</label>
     </fieldset>
     <label class="pickbox"><input type="checkbox" id="picks"> keeper&#8217;s picks</label>
+    <button type="button" id="clear-wall" hidden>Clear filters</button>
   </form>
 </section>
 <section class="corridor" aria-label="The lockers">
@@ -2974,7 +2975,10 @@
     <span class="door ajar"><span class="plate">1F3D9</span><span class="vent"></span><span class="tape">1F3D9</span><span class="handle"></span></span></a></li>
   </ol>
   <div class="floor" aria-hidden="true"></div>
-  <p class="none-found" id="nonefound" hidden>No locker matches.</p>
+  <p class="none-found" id="nonefound" hidden>No locker matches these filters.
+    <a class="search-films" href="films.html">Search the films →</a>
+    <a class="search-terms" href="https://claudiaverse.com/terms/">Try the Claudia termbase ↗</a>
+  </p>
 </section>
 </main>
 <footer class="site-foot">
@@ -2982,6 +2986,7 @@
   <p class="foot-links"><a aria-label="claudia.locker is an unofficial fan directory. Visit claudia.gallery for the original work." href="https://claudia.gallery/" rel="noopener">claudia.gallery</a> &#183; <a href="https://claudia.gallery/claudia/" rel="noopener">who she is</a> &#183; <a href="https://claudia.gallery/use/" rel="noopener">the norms for using her</a> &#183; <a href="for-makers.html">for makers: to be listed, corrected or removed</a></p>
   <p class="small">Built 2026-12-13 21:38 UTC. The catalogue snapshot dates from 10 December 2026. Later additions are included.</p>
 </footer>
+<script src="assets/locker-search.js"></script>
 <script src="assets/wall.js"></script>
 </body>
 </html>

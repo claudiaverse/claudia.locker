@@ -8,6 +8,7 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 
 - [Start here](https://claudia.locker/)
 - [The locker wall](https://claudia.locker/wall.html)
+- [Claudia termbase and house vocabulary](https://claudiaverse.com/terms/)
 - [New uploads and SXSI contest guide](https://claudia.locker/latest.html)
 - [Film index and source links](https://claudia.locker/films.html)
 - [Maker directory](https://claudia.locker/makers.html)

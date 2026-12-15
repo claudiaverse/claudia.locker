@@ -6,7 +6,12 @@ function offer(href,label){
  return link;
 }
 const menuBox=document.querySelector('.more div');
-if(menuBox)menuBox.append(offer('','Creator release'));
+if(menuBox){
+ const terms=document.createElement('a');
+ terms.href='https://claudiaverse.com/terms/';terms.textContent='Claudia termbase ↗';
+ menuBox.prepend(terms);
+ menuBox.append(offer('','Creator release'));
+}
 const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');
 if(channel && location.pathname.includes('/creator/')){
  const path=new URL(channel.href).pathname.split('/').filter(Boolean);
