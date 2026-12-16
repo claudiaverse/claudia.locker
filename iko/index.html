@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>IKO leaderboard · Claudiaverse TV</title>
+<meta name="description" content="Eight pinned uploads. Rewind the IKO standings, watch the original films and see which station records they’ve earned.">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../listen/bridge.css?v=63">
+<link rel="stylesheet" href="board.css">
+<script defer src="../listen/bridge.js?v=63"></script>
+<script defer src="scores.js"></script><script defer src="board.js"></script></head>
+<body>
+<header><a href="../"><i>///</i> CLAUDIA.LOCKER</a><a href="https://claudiaverse.tv/">Channel 63 ↗</a><a data-tv="s8Fh_LgNX3A" href="https://youtu.be/s8Fh_LgNX3A" class="bell" aria-haspopup="dialog">▶ Play By Name</a></header>
+<main>
+<div class="title"><h1><em>IKO</em> Leaderboard</h1><div id="division" role="group" aria-label="Standings"><button id="claudia" aria-pressed="true">Claudia 8</button><button id="open" aria-pressed="false">Open 8</button></div></div>
+<noscript>Turn on JavaScript to replay the standings. <a href="https://attention.gallery/">Visit the source catalogue.</a></noscript>
+<section id="hero" aria-label="Leader">
+<div class="record" aria-hidden="true"><b id="disc">01</b></div>
+<div class="topcopy"><div class="eyebrow" id="kicker">International Knock Out</div><h2><a id="lead"></a></h2><div id="artist"></div></div>
+<div class="tally"><strong id="views"></strong><span>Lifetime YouTube views</span><a id="record" href="#records"></a><span id="next"></span></div>
+</section>
+<section class="time" aria-label="Leaderboard replay">
+<div class="transport">
+<button id="back" aria-label="Rewind" title="Rewind">◀◀</button>
+<button id="play" aria-label="Play history">▶</button>
+<button id="skip" aria-label="Fast forward" title="Fast forward">▶▶</button>
+<input id="seek" type="range" min="0" step="1" value="0" aria-label="Scrub readings">
+<button id="last">Latest</button></div>
+<div class="line"><time id="stamp"></time><span id="frame"></span></div>
+</section>
+<div class="info"><span id="state" role="status">Reading the station log…</span><button id="check">↻ Refresh</button></div>
+<table aria-label="IKO standings"><thead><tr><th>#</th><th>Play original</th><th>Views</th><th title="Since the first reading of the Toronto day">Today</th><th title="Versus the last reading on the previous Toronto day">vs. yday</th></tr></thead><tbody id="ranks"></tbody></table>
+<p class="sub">Toronto time. Today starts at each film’s first count that day. Yesterday uses the last count on the previous calendar day. A dash means there’s no comparison. An asterisk marks an earlier reading.</p>
+<details><summary>How the chart works</summary>
+<p>One pinned YouTube upload per maker. For each board we chose the highest-viewed film from each of the top eight makers in the 16 December UTC edition of <a href="https://attention.gallery/">attention.gallery</a>. Claudia 8 uses the gallery’s Claudia tag. Open 8 includes all tags. These are independent editorial picks. No maker registration or endorsement is implied.</p>
+<p>Only lifetime views count. Ties share a place. The controls step through actual readings with no estimates between them. Rank arrows compare with the preceding reading. An upload missing from a check can keep its prior total for up to 24 hours with an asterisk. Open the log below for exact times.</p>
+<p>Opening this chart checks the public gallery for newer YouTube counts. It checks again every 15 minutes while visible. New gallery readings are stored in this browser for up to 30 days where available. The shared launch log includes direct YouTube checks. Refresh rates vary. Opening a film loads the maker’s original YouTube player.</p>
+</details>
+<details><summary>Reading log and sources</summary><div id="sources"></div></details>
+<section id="records"><div class="eyebrow">Claudiaverse TV　/　Record room</div><h2>On the record</h2><p>One award per threshold per upload, including milestones reached before the station opened. These are our own view awards. The first time we see a count may be later than the day it crossed the line.</p>
+<div id="scale"></div>
+<p id="rollstamp"></p>
+<label for="filter">Find a record by maker or title</label><input type="search" id="filter" placeholder="Try Telosapien" maxlength="120">
+<div id="awards"></div>
+</section><footer>Independent fan chart　·　<a href="https://attention.gallery/">attention.gallery ↗</a>　·　<a href="../">Back to the Locker</a></footer></main></body></html>
