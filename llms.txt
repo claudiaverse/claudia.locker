@@ -24,3 +24,5 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 - [Scope of Deckwave creator releases, version 1.0](https://claudia.locker/release-v1.html)
 - [Claudia’s original creator guidelines](https://claudia.gallery/use/)
 - [About the directory](https://claudia.locker/about.html)
+
+- [Open invitation](https://claudia.locker/join/) — List a film, ask about a persona, grant scoped Deckwave permission or open your original text to everyone. A listing grants no reuse rights.

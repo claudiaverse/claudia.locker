@@ -82,6 +82,10 @@ function changeMode(mode){
 $('entire').onclick=()=>changeMode(true);
 $('single').onclick=()=>changeMode(false);
 form.addEventListener('input',edit);
+// Never let Enter in a public field act as a private signature.
+form.addEventListener('keydown',event=>{
+ if(event.key==='Enter'&&event.target.matches('input'))event.preventDefault();
+});
 function checkDate(){
  if(today()===date)return true;
  date=today();edit();show('warnings','The UTC date changed. Please check the scope again.');return false;

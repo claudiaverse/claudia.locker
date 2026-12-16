@@ -2,6 +2,18 @@
  const form=document.querySelector('#ask'),state=document.querySelector('#state'),group=form.querySelector('fieldset'),send=form.querySelector('button');
  const local=['127.0.0.1','localhost','[::1]'].includes(location.hostname);
  let to='',id='',busy=false;
+ const hint=document.querySelector('.ask > p');
+ if(location.hash==='#list'){
+   form.elements.kind.value='addition';
+   hint.textContent='Introduce a film or character. Include the public source, maker credit and any published terms. The directory team will review it privately. Listing grants no remix rights.';
+   form.elements.item.placeholder='Public film or character link';
+   form.elements.message.placeholder='Name, public credit and one detail to recognise her by';
+ }else if(location.hash==='#pitch'){
+   form.elements.kind.value='other';
+   hint.textContent='Pitch a character privately to the Claudiaverse. Tell us what you want her to do and leave a reply address if you want to discuss it. A pitch grants no rights.';
+   form.elements.item.placeholder='Character name or public profile';
+   form.elements.message.placeholder='Your idea, credits and any limits. Keep private kits off this form.';
+ }
  if(local)to=new URL('/private/request',location.origin).href;
  else if(location.protocol==='https:'){
   try{const config=await(await fetch('assets/receiver.json',{cache:'no-store',redirect:'error'})).json();
