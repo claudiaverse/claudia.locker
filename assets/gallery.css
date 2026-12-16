@@ -1,0 +1,15 @@
+.gallery-note{padding:1rem 1.2rem;margin:1.2rem 0;border-inline-start:3px solid var(--crt);background:#73e9bf0b;max-width:66ch}
+.gallery-note p{margin:.45rem 0;font-size:.93rem}
+.gallery-note a,.source-link a{text-decoration:underline;text-underline-offset:.18em}
+.source-link{display:block;font-size:.77rem;margin-block:.25rem}
+.source-link a{color:var(--crt)}
+#filmindex td{overflow-wrap:anywhere}
+@media(max-width:600px){
+#filmindex, #filmindex tbody{display:block}
+#filmindex thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+#filmindex tr:not([hidden]){display:grid;grid-template-columns:1fr auto;border-bottom:1px solid #333;padding-block:.6rem;gap:.2rem}
+#filmindex td{display:block;border:0;padding:.15rem;white-space:normal;max-width:none;width:auto}
+#filmindex .ftitle{grid-column:1/-1;grid-row:1}
+#filmindex .fdate{font-size:.8rem;color:var(--faint);grid-row:3}
+#filmindex td:last-child{grid-column:2;grid-row:2/4;align-self:center;max-width:8rem}
+}

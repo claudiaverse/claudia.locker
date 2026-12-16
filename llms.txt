@@ -6,6 +6,8 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 
 ## Discovery
 
+- [Claudia films shared with attention.gallery](https://claudia.locker/films.html?q=attention.gallery) — 131 matches by YouTube ID from [their Claudia tag](https://attention.gallery/claudia) on 16 December 2026. The 38 additions to the index have no assigned door. Discovery and dates courtesy of [attention.gallery](https://attention.gallery/). Check the original upload and creator terms separately.
+
 - [Start here](https://claudia.locker/)
 - [The locker wall](https://claudia.locker/wall.html)
 - [Claudia termbase and house vocabulary](https://claudiaverse.com/terms/)
