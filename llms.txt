@@ -16,7 +16,7 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 - [Maker directory](https://claudia.locker/makers.html)
 - [Characters](https://claudia.locker/characters.html)
 - [Published Claudiaverse episodes](https://claudia.locker/claudiaverse.html)
-- [Local playback with Deckwave](https://deckwave.fm/)
+- [Play By Name on Claudiaverse TV](https://claudia.locker/) · Original YouTube player. [Open in Deckwave](https://deckwave.fm/?v=s8Fh_LgNX3A)
 
 ## Permissions and provenance
 
