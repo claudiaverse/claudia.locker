@@ -1,5 +1,8 @@
 a.play-tv,.watch-tv .play-tv{font:700 13px/1.2 var(--mono,monospace);color:#99f3df;background:#112728;border:1px solid #3b786f;display:inline-flex;min-height:36px;align-items:center;gap:8px;padding:6px 12px;border-radius:5px;margin:6px 8px 6px 0;text-decoration:none}
 .play-tv:before{content:"";border-block:5px solid transparent;border-left:8px solid currentColor}
+.play-tv.youtube-only:before{display:none}
+a.play-tv.youtube-only,#filmindex .ftitle a.tv-small.youtube-only{border-color:#805936;color:#ffd7a1;background:#291d14}
+a.play-tv.youtube-only:is(:hover,:focus-visible),#filmindex .ftitle a.tv-small.youtube-only:is(:hover,:focus-visible){background:#ffd7a1;color:#291d14}
 a.play-tv:hover,a.play-tv:focus-visible,.watch-tv .play-tv:hover{background:#96f0dc;color:#101521}
 #filmindex .ftitle a.tv-small{font-size:12px;min-height:34px;padding:5px 10px;margin:3px 9px 3px 0;vertical-align:middle;color:#99f3df}
 #filmindex .ftitle a.tv-small:is(:hover,:focus-visible){background:#96f0dc;color:#101521}

@@ -39,7 +39,10 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
     const a=document.createElement('a');
     a.href=entry.href;
     let subtitle=entry.maker,action=entry.plate;
-    if(entry.kind==='Film'){
+    if(entry.kind==='Film' && window.ClaudiaTV?.youtubeOnly(entry.id)){
+      action='YouTube only ↗';
+      a.title='Embedding disabled · Watch on YouTube';
+    }else if(entry.kind==='Film'){
       a.dataset.tv=entry.id;
       a.dataset.title=entry.name+' · '+entry.maker;
       a.setAttribute('aria-haspopup','dialog');
