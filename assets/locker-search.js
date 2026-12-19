@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/LwFjXyjbsyk': 'certified ai as wife ai wife',
     'https://youtu.be/VwCxiTVqrqY': 'certified ai girlfriend',
     'locker/astra-bell-deckwave.html': 'astra bell 6.3 astra 6.3 by name return operator claudiaverse s1e1',
     'locker/citywalker-deckwave.html': 'city walker that one instead claudiaverse s2e2'
