@@ -1,6 +1,8 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/3dyxYMHcmoE': 'certified model-competition im cool 952322 3dyxYMHcmoE',
+    'https://youtu.be/2n2b_j8cyCY': 'certified the dark android 2n2b_j8cyCY',
     'https://youtu.be/a7SWUhbG4P4': 'certified claudia as caregiver ai caregiver caregiving 916660 a7SWUhbG4P4',
     'https://youtu.be/cuFGr6kmsCQ': 'certified christmas holiday lowtideradiohq cuFGr6kmsCQ',
     'https://youtu.be/LwFjXyjbsyk': 'certified ai as wife ai wife',
