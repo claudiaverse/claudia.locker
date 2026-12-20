@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://claudia-locker-requests.frontiervalley.workers.dev; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Pitch your story, song, or game idea · ClaudiaVerse</title>
+<meta name="description" content="Send the ClaudiaVerse team an original story, song, or game idea. Private submissions with a full rights release and credit if used.">
+<link rel="canonical" href="https://claudia.locker/pitch/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="desk.css">
+<script src="desk.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#slip">Skip to the pitch form</a>
+<header><a class="word" href="https://claudiaverse.com/" aria-label="ClaudiaVerse home">CLAUDIA<span>VERSE</span></a>
+<nav aria-label="Pitch desk"><a href="#terms">Read the release</a><a href="https://claudiaverse.com/tv/">Watch TV ↗</a></nav></header>
+<main>
+<div class="hero">
+<div class="kicker"><i></i> Open line &nbsp; / &nbsp; Channel 63</div>
+<h1>Pitch your<br><em>story, song,</em><br>or game idea.</h1>
+<p class="lede">What happens after the phone rings? Give us the scene, the hook or the first move.</p>
+<img class="phone" src="line.svg" width="510" height="204" alt="">
+<p class="promise"><strong>Full release. Credit only.</strong> If we use your pitch, we’ll credit you by the name you give us. No payment, royalties or approval rights. <a href="#terms">Check the terms first.</a></p>
+</div>
+<div id="slip" class="paper">
+<div class="ticket"><span>ClaudiaVerse &nbsp; / &nbsp; Pitch desk</span><span id="page">01 / 02</span></div>
+<noscript>Turn on JavaScript to use the private inbox. You can still read the release below.</noscript>
+<form id="write" autocomplete="off" method="post">
+<fieldset disabled>
+<legend>What’s your idea?</legend>
+<div class="kinds">
+<label><input type="radio" name="kind" value="Story" checked><span><svg viewBox="0 0 24 24"><path d="M3 5Q8 3 12 6Q16 3 21 5V19Q16 17 12 20Q8 17 3 19Z M12 6V20"/></svg>Story</span></label>
+<label><input type="radio" name="kind" value="Song"><span><svg viewBox="0 0 24 24"><path d="M8 17V6L20 3V14M8 10L20 7"/><ellipse cx="5" cy="17" rx="3" ry="2.5"/><ellipse cx="17" cy="14" rx="3" ry="2.5"/></svg>Song</span></label>
+<label><input type="radio" name="kind" value="Game"><span><svg viewBox="0 0 24 24"><path d="M8 6H16Q20 6 21 12L22 17Q22 21 18 18L15 15H9L6 18Q2 21 2 17L3 12Q4 6 8 6Z M6 11H10 M8 9V13 M15 12H15.2 M18 10H18.2"/></svg>Game</span></label>
+</div>
+<label for="idea" id="prompt">Who wants what, and what gets in the way?</label>
+<textarea id="idea" required rows="5" maxlength="1500" aria-describedby="hint count" placeholder="Bell gets a call from tomorrow. She recognises her own voice asking her to hang up."></textarea>
+<div class="under"><span id="hint">Your own words only. Leave out private details.</span><span id="count">0 / 1500</span></div>
+<label for="credit">Credit me as</label>
+<input id="credit" type="text" required maxlength="70" placeholder="Public name or alias" aria-describedby="creditHint">
+<small id="creditHint">This name will appear in the credits if we use your idea.</small>
+<label for="reply">Reply email <small>optional · private</small></label>
+<input type="email" id="reply" maxlength="254" placeholder="you@example.com" autocomplete="email">
+<button class="action" type="submit">Review pitch &amp; release <span>→</span></button>
+<p class="under last">Nothing is sent on this step.</p>
+</fieldset>
+</form>
+<section id="preview" hidden>
+<h2 tabindex="-1" id="reviewHead">Check your pitch</h2>
+<dl><dt id="typeOut">Story</dt><dd id="ideaOut"></dd><dt>Public credit</dt><dd id="creditOut"></dd><dt>Reply email · private</dt><dd id="replyOut"></dd></dl>
+<button type="button" id="edit" class="plain">← Edit pitch</button>
+</section>
+<section id="terms" tabindex="-1">
+<h2>Full pitch release</h2>
+<div class="mono">CV-PITCH-01 &nbsp; / &nbsp; 20 DEC 2026</div>
+<div id="agreement">
+<p><b>My submission.</b> I’m of legal age to sign where I live. I wrote this pitch, own my original contribution and have authority to grant these rights. The release covers the text I submit and my original contributions in it. It excludes anyone else’s work, my signature and my contact details.</p>
+<p><b>Full transfer.</b> On receipt, I assign all transferable rights in my submission, including copyright, to the operator of ClaudiaVerse and <a href="https://www.youtube.com/@deckwave-app" target="_blank" rel="noopener">Deckwave (@deckwave-app)</a> worldwide for their full legal term. Where assignment is unavailable, I grant the same rights by exclusive, irrevocable, royalty-free, transferable and sublicensable licence to the fullest extent allowed by law.</p>
+<p><b>Use and changes.</b> The operator and its licensees may edit, combine, adapt, produce, perform, reproduce, publish, distribute, promote and otherwise use the submission in any media, including commercially, without further consent. To the extent allowed by law I waive moral rights except for the credit below and release claims arising from these authorised uses. This leaves rights that cannot legally be waived intact.</p>
+<p><b>Credit only.</b> If the team uses my contribution, the operator will give my chosen public credit in the work or its accompanying credits. I receive no payment, royalties, ownership of the resulting production, prior review or approval. The team may decline the pitch or develop similar ideas independently. No reply or production is promised.</p>
+</div>
+<p class="privacy">The pitch and signed release go to the team’s private Cloudflare inbox for review and recordkeeping. Your pitch may later be published under this release. Your signature and reply email stay private. <a href="https://claudia.locker/request.html" target="_blank" rel="noopener">Ask about a submission ↗</a></p>
+</section>
+<form id="sign" hidden method="post" autocomplete="off">
+<fieldset>
+<label for="signature">Electronic signature <small>private</small></label>
+<input id="signature" type="text" required maxlength="100" placeholder="Type your name to sign">
+<label class="check"><input id="agree" required type="checkbox"><span>I agree to the full release above. I transfer my rights in this pitch for credit only if used.</span></label>
+<button type="submit" class="action" id="send">Sign &amp; send pitch <span>→</span></button>
+</fieldset>
+</form>
+<p id="state" role="status" tabindex="-1"></p>
+<section id="done" hidden>
+<h2 tabindex="-1" id="thanks">You’re through.</h2>
+<p>Your signed pitch reached the private inbox. Keep your copy and this reference if you need to contact us.</p>
+<p id="number"></p>
+</section>
+<button type="button" id="save" hidden class="plain">Download my copy ↓</button>
+</div>
+</main>
+<footer><span>Claudia was created by <a href="https://claudia.gallery/">anabology</a>. An independent fan project by <a href="https://deckwave.fm/">Deckwave</a>.</span><a href="https://claudiaverse.com/join/">Share an existing character or film ↗</a></footer>
+</body></html>
