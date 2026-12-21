@@ -1,11 +1,17 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/bKPKau4pmYE': 'certified bKPKau4pmYE',
+    'https://youtu.be/xB8a2UdGwNo': 'certified xB8a2UdGwNo',
+    'https://youtu.be/GrfRZEa6hZ0': 'certified GrfRZEa6hZ0 aditazzz',
+    'https://youtu.be/7xOe9ALd8UM': 'certified 7xOe9ALd8UM',
+    'https://youtu.be/b3Olil4QqkM': 'certified b3Olil4QqkM',
+    'https://youtu.be/tMUW2UDl-40': 'certified tMUW2UDl-40',
     'https://youtu.be/3dyxYMHcmoE': 'certified model-competition im cool 952322 3dyxYMHcmoE',
     'https://youtu.be/2n2b_j8cyCY': 'certified the dark android 2n2b_j8cyCY',
     'https://youtu.be/a7SWUhbG4P4': 'certified claudia as caregiver ai caregiver caregiving 916660 a7SWUhbG4P4',
     'https://youtu.be/cuFGr6kmsCQ': 'certified christmas holiday lowtideradiohq cuFGr6kmsCQ',
-    'https://youtu.be/LwFjXyjbsyk': 'certified ai as wife ai wife',
+    'https://youtu.be/LwFjXyjbsyk': 'certified ai as wife ai wife LwFjXyjbsyk',
     'https://youtu.be/VwCxiTVqrqY': 'certified ai girlfriend',
     'locker/astra-bell-deckwave.html': 'astra bell 6.3 astra 6.3 by name return operator claudiaverse s1e1',
     'locker/citywalker-deckwave.html': 'city walker that one instead claudiaverse s2e2'
