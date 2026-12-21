@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/wblV6eIgAYg': '977973 claudia green claudia red slopcore music videos @slopcoremusicvideos abliterated the missing no certified wblv6eigayg',
     'https://youtu.be/bKPKau4pmYE': 'certified bKPKau4pmYE',
     'https://youtu.be/xB8a2UdGwNo': 'certified xB8a2UdGwNo',
     'https://youtu.be/GrfRZEa6hZ0': 'certified GrfRZEa6hZ0 aditazzz',
