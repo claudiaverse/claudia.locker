@@ -35,11 +35,19 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
     }
     return first.concat(rest);
   }
+  // Preserve a searchable publication record without presenting an unavailable player.
+  const redactedFilms=new Map([
+    ['5GgNIOJFb_g','locker/astra-blue-astra-blue.html#v-5GgNIOJFb_g']
+  ]);
   function result(entry){
     const a=document.createElement('a');
     a.href=entry.href;
     let subtitle=entry.maker,action=entry.plate;
-    if(entry.kind==='Film' && window.ClaudiaTV?.youtubeOnly(entry.id)){
+    if(entry.kind==='Film' && redactedFilms.has(entry.id)){
+      a.href=redactedFilms.get(entry.id);
+      action='Redacted';
+      a.title='View the publication record';
+    }else if(entry.kind==='Film' && window.ClaudiaTV?.youtubeOnly(entry.id)){
       action='YouTube only ↗';
       a.title='Embedding disabled · Watch on YouTube';
     }else if(entry.kind==='Film'){

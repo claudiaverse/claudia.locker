@@ -301,6 +301,9 @@ table.themes-t td { vertical-align: top; }
 .v2-film-id img { display: block; flex: none; }
 .v2-film-id h4 { margin: 0; font: 600 1rem/1.35 var(--body); text-transform: none; color: var(--ink); }
 .v2-date { font-size: .88rem; color: var(--dim); }
+.film-redacted { display: inline-block; padding: .1em .45em; border: 1px solid currentColor; border-radius: 2px; background: #30181e; color: #ffa699; font: 700 .75rem/1.35 var(--mono); letter-spacing: .08em; vertical-align: .08em; }
+.film-availability { margin-top: .5em; color: var(--ink); font-size: .92rem; }
+.film-evidence { margin-top: .35em; font-size: .87rem; color: var(--dim); overflow-wrap: anywhere; }
 .v2-film-read { display: flex; flex-direction: column; gap: 3px; }
 .v2-voice { font-size: .88rem; color: var(--dim); }
 .v2-est { font: .9rem/1.4 var(--mono); color: var(--crt); }
