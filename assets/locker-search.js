@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/rjikMGZupo0': '972299 claudia jxd @jxddk certified rjikmgzupo0 pop punk pop-punk 2000s childhood friends slopcore computers can be your friends \x3c3',
     'https://youtu.be/cWfuMUWXxes': '933906 claudiaai claudia prompt riot @promptriotmusic black period bob pellerin anabology certified oh honey cwfumuwxxes cant keep me out of your streams',
     'https://youtu.be/Gh_vABqOotU': '977973·2 979095 claudia red claudia white slopcore music videos @slopcoremusicvideos certified gh_vabqootu',
     'https://youtu.be/wblV6eIgAYg': '977973 claudia green claudia red slopcore music videos @slopcoremusicvideos abliterated the missing no certified wblv6eigayg',
