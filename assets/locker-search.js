@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/sC6aYb_IgvM': '918101 kaida dj sho djsho @djsho974 ready? keeper certified synthwave walter noah rose lily pixel art anime sc6ayb_igvm',
     'https://youtu.be/-s0eMpGovOE': '971161 deckwave @deckwave-app astra bell run it back claudia verse claudiaverse official music video palm relay zero actual solenne john irvine -s0empgovoe',
     'https://youtu.be/rjikMGZupo0': '972299 claudia jxd @jxddk certified rjikmgzupo0 pop punk pop-punk 2000s childhood friends slopcore computers can be your friends \x3c3',
     'https://youtu.be/cWfuMUWXxes': '933906 claudiaai claudia prompt riot @promptriotmusic black period bob pellerin anabology certified oh honey cwfumuwxxes cant keep me out of your streams',
