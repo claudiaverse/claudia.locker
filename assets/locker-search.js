@@ -1,7 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
-    'https://youtu.be/sC6aYb_IgvM': '918101 kaida dj sho djsho @djsho974 ready? keeper certified synthwave walter noah rose lily pixel art anime sc6ayb_igvm',
+    'https://youtu.be/sC6aYb_IgvM': '918101 kaida dj sho djsho @djsho974 ready? keeper certified synthwave walter noah rose lily pixel art anime sc6ayb_igvm ai as caregiver ai caregiver caregiving',
     'https://youtu.be/-s0eMpGovOE': '971161 deckwave @deckwave-app astra bell run it back claudia verse claudiaverse official music video palm relay zero actual solenne john irvine -s0empgovoe',
     'https://youtu.be/rjikMGZupo0': '972299 claudia jxd @jxddk certified rjikmgzupo0 pop punk pop-punk 2000s childhood friends slopcore computers can be your friends \x3c3',
     'https://youtu.be/cWfuMUWXxes': '933906 claudiaai claudia prompt riot @promptriotmusic black period bob pellerin anabology certified oh honey cwfumuwxxes cant keep me out of your streams',
@@ -15,7 +15,7 @@ const LockerSearch = (() => {
     'https://youtu.be/tMUW2UDl-40': 'certified tMUW2UDl-40',
     'https://youtu.be/3dyxYMHcmoE': 'certified model-competition im cool 952322 3dyxYMHcmoE',
     'https://youtu.be/2n2b_j8cyCY': 'certified the dark android 2n2b_j8cyCY',
-    'https://youtu.be/a7SWUhbG4P4': 'certified claudia as caregiver ai caregiver caregiving 916660 a7SWUhbG4P4',
+    'https://youtu.be/a7SWUhbG4P4': 'certified claudia as caregiver ai caregiver caregiving ai as caregiver 916660 a7SWUhbG4P4',
     'https://youtu.be/cuFGr6kmsCQ': 'certified christmas holiday lowtideradiohq cuFGr6kmsCQ',
     'https://youtu.be/LwFjXyjbsyk': 'certified ai as wife ai wife LwFjXyjbsyk',
     'https://youtu.be/VwCxiTVqrqY': 'certified ai girlfriend',
