@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    'https://youtu.be/NSmW249AP4U': '933631 checkmate sigterm @sigtermusic claudia nothing to hide grunge surveillance privacy nsmw249ap4u',
     'https://youtu.be/X0ehDo7a_pM': '948876 y2y2r direct the machine @directthemachine claudia same girl new song now what x0ehdo7a_pm',
     'https://youtu.be/pP_M8sZe2eA': '@tetsuosi channel 129',
     'https://youtu.be/HBpHLRP46sI': '@tetsuosi channel 129',
