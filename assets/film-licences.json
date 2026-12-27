@@ -16,6 +16,19 @@
       "basis": "catalogue record of YouTube licence"
     },
     {
+      "id": "5AeyQVIGay0",
+      "title": "Hand on the Wall",
+      "maker": "Nick Johnson",
+      "recorded": "2026-12-27",
+      "evidence": "https://www.youtube.com/watch?v=5AeyQVIGay0",
+      "published": "2026-11-21",
+      "makerPage": "creator/nick-johnson.html#v-5AeyQVIGay0",
+      "source": "https://www.youtube.com/watch?v=5AeyQVIGay0",
+      "licence": "CC BY",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field on the original upload"
+    },
+    {
       "id": "1vpsaHaeNCc",
       "title": "FOR THE FIRST TIME AGAIN | Doompop Music Video made with Claude Fable 5.2",
       "maker": "Music for Humans",
@@ -26,6 +39,19 @@
       "checked": "2026-12-27",
       "licenceInfo": "https://www.youtube.com/t/creative_commons",
       "basis": "YouTube licence field"
+    },
+    {
+      "id": "oJXGU2zL3lM",
+      "title": "Ninety-Nine Percent (Not Even A.I.) - Claude Opus 5.5 music video",
+      "maker": "TheSignalWithin",
+      "recorded": "2026-12-27",
+      "evidence": "https://www.youtube.com/watch?v=oJXGU2zL3lM",
+      "published": "2026-11-07",
+      "makerPage": "creator/thesignalwithin.html#v-oJXGU2zL3lM",
+      "source": "https://www.youtube.com/watch?v=oJXGU2zL3lM",
+      "licence": "CC BY",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field on the original upload"
     },
     {
       "id": "YvnkIz9h87U",
@@ -86,6 +112,19 @@
       "checked": "2026-12-27",
       "licenceInfo": "https://www.youtube.com/t/creative_commons",
       "basis": "YouTube licence field"
+    },
+    {
+      "id": "aLRmcVU2oWw",
+      "title": "Obsolete (you will be) - Claude Opus 5.5 Music Video",
+      "maker": "Hanno Lehtiniemi",
+      "recorded": "2026-12-27",
+      "evidence": "https://www.youtube.com/watch?v=aLRmcVU2oWw",
+      "published": "2026-10-15",
+      "makerPage": "creator/hanno-lehtiniemi.html#v-aLRmcVU2oWw",
+      "source": "https://www.youtube.com/watch?v=aLRmcVU2oWw",
+      "licence": "CC BY",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field on the original upload"
     },
     {
       "id": "QhiHMOSBqJs",
