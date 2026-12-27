@@ -10,6 +10,9 @@ if(menuBox){
  const terms=document.createElement('a');
  terms.href='https://claudiaverse.com/terms/';terms.textContent='Claudia termbase ↗';
  menuBox.prepend(terms);
+ const licences=document.createElement('a');
+ licences.href=prefix+'licences.html';licences.textContent='CC BY & CC0 films';
+ menuBox.append(licences);
  menuBox.append(offer('','Creator release'));
 }
 const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');

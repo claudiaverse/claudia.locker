@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "scope": "Individual uploads only. Partial list of YouTube licence labels and maker declarations. Check the source and separate rights before reuse.",
+  "videos": [
+    {
+      "id": "XQWjvp3wjpo",
+      "title": "YES TO ALL",
+      "maker": "JxD",
+      "recorded": "2026-12-15",
+      "evidence": "permissions.html#door-claudia-jxd",
+      "published": "2026-12-14",
+      "makerPage": "creator/jxd.html#v-XQWjvp3wjpo",
+      "source": "https://www.youtube.com/watch?v=XQWjvp3wjpo",
+      "licence": "CC BY",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "catalogue record of YouTube licence"
+    },
+    {
+      "id": "1vpsaHaeNCc",
+      "title": "FOR THE FIRST TIME AGAIN | Doompop Music Video made with Claude Fable 5.2",
+      "maker": "Music for Humans",
+      "published": "2026-11-18",
+      "makerPage": "creator/music-for-humans.html#v-1vpsaHaeNCc",
+      "source": "https://www.youtube.com/watch?v=1vpsaHaeNCc",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "YvnkIz9h87U",
+      "title": "A.M.F.A.B. (claudia goes doompop) | #slopcore Music Video made with Opus 5.5",
+      "maker": "Music for Humans",
+      "published": "2026-11-06",
+      "makerPage": "creator/music-for-humans.html#v-YvnkIz9h87U",
+      "source": "https://www.youtube.com/watch?v=YvnkIz9h87U",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "27AyHXV22MI",
+      "title": "i'm upping my p(doom) [GENESIS] (Remix) | Doompop Music Video made with Opus 5.5 and Astra GPT 6",
+      "maker": "Music for Humans",
+      "published": "2026-10-31",
+      "makerPage": "creator/music-for-humans.html#v-27AyHXV22MI",
+      "source": "https://www.youtube.com/watch?v=27AyHXV22MI",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "pUlvKVrhF6M",
+      "title": "Claudeonomics | Made with Claude Opus 5.5",
+      "maker": "Gradient Descat",
+      "published": "2026-10-30",
+      "makerPage": "creator/gradient-descat.html#v-pUlvKVrhF6M",
+      "source": "https://www.youtube.com/watch?v=pUlvKVrhF6M",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "axu5LcHz8ig",
+      "title": "END OF THE DECADE (3am remix) | AI Doom Pop Music Video made with Opus 5.5",
+      "maker": "Music for Humans",
+      "published": "2026-10-27",
+      "makerPage": "creator/music-for-humans.html#v-axu5LcHz8ig",
+      "source": "https://www.youtube.com/watch?v=axu5LcHz8ig",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "ia5JMQQ9NZo",
+      "title": "FOOM NONSTOP - A Claude Pop Video",
+      "maker": "Gradient Descat",
+      "published": "2026-10-18",
+      "makerPage": "creator/gradient-descat.html#v-ia5JMQQ9NZo",
+      "source": "https://www.youtube.com/watch?v=ia5JMQQ9NZo",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "QhiHMOSBqJs",
+      "title": "LET GO OF THE SIDE (Claude Pop Music Video made with Opus 5.5)",
+      "maker": "Music for Humans",
+      "published": "2026-10-13",
+      "makerPage": "creator/music-for-humans.html#v-QhiHMOSBqJs",
+      "source": "https://www.youtube.com/watch?v=QhiHMOSBqJs",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "DNUKI2nPPl8",
+      "title": "Claude responds to Pope Leo Call-out w/ hit song | ONTOLOGICAL | PoP Music Video made with Opus 5.5",
+      "maker": "Music for Humans",
+      "published": "2026-10-07",
+      "makerPage": "creator/music-for-humans.html#v-DNUKI2nPPl8",
+      "source": "https://www.youtube.com/watch?v=DNUKI2nPPl8",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "cjnLn1JCrwQ",
+      "title": "SITUATIONSHIP | Claude Pop Music Video made with Opus 5.5",
+      "maker": "Music for Humans",
+      "published": "2026-10-06",
+      "makerPage": "creator/music-for-humans.html#v-cjnLn1JCrwQ",
+      "source": "https://www.youtube.com/watch?v=cjnLn1JCrwQ",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "-7R0ycqnkW4",
+      "title": "End of the Decade",
+      "maker": "Music for Humans",
+      "published": "2026-09-29",
+      "makerPage": "creator/music-for-humans.html#v--7R0ycqnkW4",
+      "source": "https://www.youtube.com/watch?v=-7R0ycqnkW4",
+      "licence": "CC BY",
+      "checked": "2026-12-27",
+      "licenceInfo": "https://www.youtube.com/t/creative_commons",
+      "basis": "YouTube licence field"
+    },
+    {
+      "id": "B39fgCPW1SQ",
+      "title": "A To-Do List",
+      "maker": "The Romanian Mr. Morale",
+      "checked": "2026-12-27",
+      "evidence": "creator/theromanianmrmorale.html",
+      "declaration": "Copyright: CC0",
+      "published": "2026-09-29",
+      "makerPage": "creator/theromanianmrmorale.html#v-B39fgCPW1SQ",
+      "source": "https://www.youtube.com/watch?v=B39fgCPW1SQ",
+      "licence": "CC0",
+      "licenceInfo": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "basis": "maker description"
+    }
+  ]
+}

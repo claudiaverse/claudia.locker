@@ -20,6 +20,8 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 
 ## Permissions and provenance
 
+- [CC BY and CC0 films](https://claudia.locker/licences.html) · [Upload records](https://claudia.locker/assets/film-licences.json) — A partial list by exact YouTube ID. Check each maker’s terms and original credits. Keep character permissions, custom artwork and separately credited assets distinct.
+
 - [Maker guidance](https://claudia.locker/for-makers.html)
 - [Character-specific reuse records](https://claudia.locker/permissions.html)
 - [Give Deckwave permission to edit and mix](https://claudia.locker/release.html)
