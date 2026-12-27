@@ -279,6 +279,7 @@ table.themes-t td { vertical-align: top; }
 .v2-flat { transform: none; }
 .v2-cap { font-size: .88rem; color: var(--dim); margin: .5em 0 0; }
 .v2-paperlabel { font: 600 .85rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--sodium); margin: 0 0 .6em; }
+.sheet-block h3.v2-stencil, .v2-stencil .lbl { color: var(--bg); }
 .v2-stencil { font: 700 .85rem/1.4 var(--stencil); letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--dim); display: inline-block; padding: 1px 8px; margin: 0 0 .6em; border: 0; box-shadow: none; }
 .v2-note { margin: 0 0 .7em; background: var(--paper); color: #1c1a12; padding: 12px 14px; box-shadow: 0 3px 10px #000; }
 .v2-note a, .v2-about a { color: #7a3f00; }
@@ -348,7 +349,7 @@ tr.traits-row td { padding-top: 0; border-top: 0; }
 .band-half p { margin: 0; font-size: 1.05rem; }
 .band-out { background: #2a2113; border-right: 2px solid #000; }
 .band-in { background: #13261a; }
-.btn { display: inline-block; align-self: flex-start; font: 700 .9rem/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; text-decoration: none; padding: .7em 1em; border: 2px solid var(--crt); color: var(--crt); }
+.btn { background: transparent; display: inline-block; align-self: flex-start; font: 700 .9rem/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; text-decoration: none; padding: .7em 1em; border: 2px solid var(--crt); color: var(--crt); }
 .btn-out { border-color: var(--sodium); color: var(--sodium); }
 .btn:hover, .btn:focus-visible { background: var(--crt); color: #000; } .btn-out:hover, .btn-out:focus-visible { background: var(--sodium); color: #000; }
 .twosites td, .twosites th { vertical-align: top; }

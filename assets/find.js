@@ -10,9 +10,35 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
   for(const [id,name,maker] of index.films){
     entries.push({...LockerSearch.record(name,maker,'','https://youtu.be/'+id,id),kind:'Film',id});
   }
+  // Open resources are destinations, never playback targets.
+  const openRows=[
+    ['Open films','CC BY and CC0','Credits','licences.html',''],
+    ['Late Checkout','Harmless Research · CC0','Credit','licences.html#late-checkout','Gene'],
+    ['The open shelf','Character kits, code and data','Browse','open.html','open kits source code'],
+    ["Gene", "Harmless Research · CC0 1.0", "Kit", "open.html#gene", "gene character kit"],
+    ["Solenne", "John Irvine · CC0 1.0", "Kit", "open.html#solenne", "solenne character kit"],
+    ["AUTO", "Slopcore Radio · CC BY 4.0", "Kit", "open.html#auto", "auto character kit"],
+    ["Chet G.P. Tee", "EzEqEi · Creator terms", "Kit", "open.html#chet", "chet character kit"],
+    ["Claudia", "anabology · Creator terms", "Kit", "open.html#claudia", "claudia character kit"],
+    ["Until Further Notice", "Andres Guadamuz · technollama · CC0 1.0", "Code", "open.html#until", "until"],
+    ["Soraivel", "Soraivel · MIT · data", "Data", "open.html#soraivel", "soraivel"],
+    ["P(doom) video engine", "Giacomo Magnanini · mexicat · MIT · code", "Code", "open.html#pdoom", "pdoom"]
+  ];
+  const resource=([title,by,label,url,tags])=>({...LockerSearch.record(title,by,'',url,tags),kind:'Resource',action:label});
+  const resources=openRows.map(resource);
+  const openQueries=new Map([
+    ['ccby','CC BY'],['ccby40','CC BY'],['creativecommonsattribution','CC BY'],
+    ['cc0','CC0'],['cczero','CC0'],['publicdomain','CC0'],['creativecommonszero','CC0'],
+    ['creativecommons','All'],['openfilms','All'],['cc','All']
+  ]);
   function matches(){
     const query=LockerSearch.query(input.value);
     if(!query.q)return [];
+    const group=openQueries.get(query.q.replace(/ /g,''));
+    if(group){
+      const first=group==='All'?resources[0]:resource([group+' films','Terms for each film','Credits','licences.html?show='+encodeURIComponent(group),'']);
+      return [first,resources[2],...resources.filter((e,i)=>i!==0&&i!==2&&e.maker.includes('· '+group))];
+    }
     const hits=[];
     // A cover locker can be named after the original maker (e.g. Telosapien).
     const maker=entries.find(entry=>entry.kind==='Maker' &&
@@ -33,7 +59,8 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
       (seen.has(entry.kind)?rest:first).push(entry);
       seen.add(entry.kind);
     }
-    return first.concat(rest);
+    const extras=resources.filter(e=>LockerSearch.score(e,query)>=0);
+    return [...extras.filter(e=>e.title===query.q),...first,...extras.filter(e=>e.title!==query.q),...rest];
   }
   // Preserve a searchable publication record without presenting an unavailable player.
   const redactedFilms=new Map([
@@ -42,7 +69,7 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
   function result(entry){
     const a=document.createElement('a');
     a.href=entry.href;
-    let subtitle=entry.maker,action=entry.plate;
+    let subtitle=entry.maker,action=entry.action||entry.plate;
     if(entry.kind==='Film' && redactedFilms.has(entry.id)){
       a.href=redactedFilms.get(entry.id);
       action='Redacted';

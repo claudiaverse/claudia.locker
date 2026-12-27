@@ -19,7 +19,8 @@
       button.addEventListener('click', () => select(term));
       group.append(button);
     }
-    select('All');
+    const requested=new URLSearchParams(location.search).get('show');
+    select(!location.hash && choices.includes(requested) ? requested : 'All');
     group.hidden = false;
     window.addEventListener('hashchange', () => {
       const target = document.getElementById(location.hash.slice(1));
