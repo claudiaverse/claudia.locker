@@ -1,0 +1,78 @@
+/* Locker format navigation */
+.format-nav, .format-choices {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+  margin:1rem 0 1.25rem; font:600 .94rem/1.2 var(--body);
+}
+.format-nav a, .format-choices button, .format-back {
+  display:inline-flex; justify-content:center; align-items:center; gap:9px;
+  min-height:44px; padding:.6em .95em; border-radius:6px; text-decoration:none;
+  background:#211d2d; border:1px solid #55495b; color:var(--ink);
+  cursor:pointer; font:inherit; box-sizing:border-box;
+}
+.format-nav a:first-child, .format-choices button[aria-pressed=true] {
+  color:#170f18; background:var(--sodium); border-color:var(--sodium);
+}
+.format-nav a[href^="#shorts"]:not(:first-child) {
+  color:var(--crt); background:#14272a; border-color:#386765;
+}
+.format-nav b, .format-choices b, .format-heading b {
+  font:700 .92em/1 var(--mono); font-variant-numeric:tabular-nums;
+}
+.format-nav a:hover, .format-back:hover, .format-choices button:hover, .format-stack>summary:hover {
+  border-color:var(--ink); box-shadow:0 0 0 1px var(--ink);
+}
+.format-nav :focus-visible, .format-choices :focus-visible, .format-stack :focus-visible {
+  outline:3px solid var(--ink); outline-offset:3px;
+}
+.format-group { margin:1em 0 1.5em; min-width:0; }
+.format-group .format-heading {
+  display:flex; align-items:baseline; flex-wrap:wrap; gap:8px;
+  margin:0; padding:0 0 .25em; color:var(--ink);
+  font:700 clamp(1.45rem,3.4vw,2rem)/1.2 var(--body); letter-spacing:-.03em; text-transform:none;
+  border-bottom:1px solid #574656; box-shadow:none; scroll-margin-top:22px;
+}
+.format-heading b {color:var(--sodium); font-size:.68em}
+.format-heading[id^="shorts"] b {color:var(--crt)}
+.format-heading a { margin-left:auto; display:inline-flex; align-items:center; min-height:42px;
+  font:600 .84rem/1.3 var(--body); text-decoration:none; letter-spacing:0; color:var(--crt)}
+.format-heading a:hover {text-decoration:underline}
+.format-stack {border:1px solid #473e51; background:#191623; border-radius:6px; margin-top:.8em; padding:0 .9em}
+.format-stack>summary {min-height:46px; box-sizing:border-box; padding:.75em .9em; margin:0 -.9em;
+  cursor:pointer; color:var(--crt); font-weight:600; border-radius:6px}
+.format-stack[open]>summary .fold-more,.format-stack:not([open])>summary .fold-less {display:none}
+.format-stack .format-back {font:600 .9rem/1.25 var(--body); color:var(--crt); margin:.85rem 0}
+.format-mark {display:inline-block; color:#ffd2a6; font:600 .72rem/1.3 var(--mono);
+  border:1px solid #75533f; padding:.15em .45em; border-radius:4px;
+  margin-right:.55em; vertical-align:.08em; white-space:nowrap}
+.format-mark[data-type=shorts]{color:#90e9db;border-color:#3b686c}
+.format-mark[data-type=live]{color:#ffc2dc;border-color:#804666}
+.ftitle a[id^="v-"] {scroll-margin-top:110px}
+.format-choices {margin:1rem 0}
+.format-choices button {padding:.65em .9em}
+.format-choices button:disabled {cursor:default;opacity:.65}
+@media(max-width:480px){
+ .format-nav, .format-choices {font-size:.86rem;gap:6px}
+ .format-nav a,.format-choices button {padding:.55em .7em; gap:6px;flex-grow:1}
+ .format-stack {padding:0 .65em}
+ .format-stack>summary {margin:0 -.65em;padding-left:.65em}
+ .format-stack .v2-film-id {flex-wrap:wrap}
+ .format-stack .v2-film-id>div {flex:1 1 130px}
+ .format-heading a {min-height:44px}
+}
+
+.format-choices[hidden], .format-choices button[hidden] { display:none }
+#new-format {color:var(--ink);background:var(--bg2);border:1px solid #765f77;border-radius:4px;font:inherit;min-height:44px;padding:.5rem}
+.arr-tools {flex-wrap:wrap}
+
+.catalogue-notes {font-size:.92rem;max-width:760px;color:var(--dim)}
+.catalogue-notes summary {color:var(--crt);padding:.45em 0;cursor:pointer}
+.directory p.format-help {margin:.25em 0;font-size:.93rem;color:var(--dim)}
+.directory .jump .btn {color:var(--sodium);font:inherit;font-size:14px;padding:4px 8px;border:0;background:#282130;border-radius:4px}
+.directory .format-choices {margin:.8em 0 0}
+.arr-tools input {grid-column:1/-1}
+@media (max-width:480px){
+ .directory .format-choices button {padding:.55em .6em}
+ .directory .filmtools {gap:6px}
+ .directory .filmtools #ffilter {padding:.75rem .6rem}
+ .directory .jump {gap:6px;margin:.25rem 0 .8rem}
+}

@@ -8,12 +8,14 @@
     const items = Array.from(section.querySelectorAll('.a-item'), item => [item,norm(item.innerText)]);
     return {section,items};
   });
+  const format=document.getElementById('new-format');
   function find() {
     const words = norm(input.value).split(/\s+/);
     const counts = sections.map(({section,items}) => {
       let count=0;
       for (const [item,s] of items) {
-        item.hidden = !words.every(word => s.includes(word));
+        item.hidden = !words.every(word => s.includes(word)) ||
+          (section.id==='uploads' && format.value && format.value!==item.dataset.format);
         if (!item.hidden) count++;
       }
       section.hidden = count === 0;
@@ -26,8 +28,9 @@
     }
     status.textContent = counts[0]+hits ? 'Uploads · '+counts[0]+'　 Round 1 · '+counts[1]+'　 Round 2 · '+counts[2] : 'No matches. Try a shorter title or clear the search.';
   }
+  format.addEventListener('change',find);
   form.hidden=false;
   input.addEventListener('input',find);
-  form.querySelector('button').addEventListener('click',()=>{ input.value=''; find(); input.focus(); });
+  form.querySelector('button').addEventListener('click',()=>{ input.value=''; format.value=''; find(); input.focus(); });
   find();
 })();

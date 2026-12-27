@@ -87,6 +87,7 @@ const lockerDoors=[["SAY THAT YOU WILL","WickedAI","860713","locker/say-that-you
       action='Maker ↗';
     }
     if(entry.kind==='Film' && entry.id==='rjikMGZupo0') subtitle+=' · Flashing lights at 4:16';
+    if(entry.kind==='Film' && window.LockerFormats) subtitle+=' · '+window.LockerFormats.label(entry.id);
     a.dataset.kind=entry.kind;
     for(const text of [entry.name,subtitle,action]){
       const span=document.createElement('span');span.textContent=text;a.append(span);
