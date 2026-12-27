@@ -1,6 +1,18 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    "https://youtu.be/EHCp-8qASkc": "scream test. nobody screamed. ☕ dyrgrip gs @dyrgrip ava 914158 ehcp-8qaskc back in ten short",
+    "https://youtu.be/1ldB99NaWaQ": "get out of bed, get off my prod 🛏️ dyrgrip gs @dyrgrip ava 914158 1ldb99nawaq not your homelab short",
+    "https://youtu.be/MoZQjhHQtAI": "dyrgrip gs - not your homelab dyrgrip gs @dyrgrip ava 914158 mozqjhhqtai music video",
+    "https://youtu.be/jXsawHaqVeU": "christmas eve, 3 pm. the webshop is down. 📺 dyrgrip gs @dyrgrip ava 914158 jxsawhaqveu change freeze short",
+    "https://youtu.be/16iTzkN-IGw": "don't bring a camera. 📼 dyrgrip gs @dyrgrip ava 914158 16itzkn-igw if you weren’t there short",
+    "https://youtu.be/0g77Gm0OFnU": "and here we go again 🟢 deadlock, babe dyrgrip gs @dyrgrip ava 914158 0g77gm0ofnu deadlock, babe short",
+    "https://youtu.be/4FnY1SrgENk": "nobody reads the cmdb 📼 single source of truth – dyrgrip dyrgrip gs @dyrgrip ava 914158 4fny1srgenk single source of truth short",
+    "https://youtu.be/dQoHJ7DUvao": "schrödinger's backup 🟢 alive and dead till you hit restore dyrgrip gs @dyrgrip ava 914158 dqohj7duvao schrödinger’s backup short",
+    "https://youtu.be/4S2nKJnth9w": "hot air 💨 dyrgrip goes slopcore (ai music video) dyrgrip gs @dyrgrip ava 914158 4s2nkjnth9w hot air short",
+    "https://youtu.be/wcQyEOCB9PQ": "the consultants flew home after the call ✈️ single source of truth part ii: hypercare dyrgrip gs @dyrgrip ava 914158 wcqyeocb9pq don’t touch it (hypercare) short",
+    "https://youtu.be/ec01ScyUSZM": "behind the scenes  🎬 dyrgrip goes slopcore -just a pi dyrgrip gs @dyrgrip ava 914158 ec01scyuszm just a pi short",
+    "https://youtu.be/qUQNJmHU6zs": "dyrgrip goes slopcore  - just a pi #dyrgrip #electroclash #slopcore #ai dyrgrip gs @dyrgrip ava 914158 quqnjmhu6zs just a pi short",
     "https://youtu.be/O8fDLLopf5Y": "966611 claudia slopcore @slopcorestudio i said yes to everything in 2026 (official music video) i said yes to everything in 2026 (ai music video) yes, and don't ask again yes and don’t ask again yes and dont ask again claudia san francisco o8fdllopf5y keeper certified",
     'https://youtu.be/NSmW249AP4U': '933631 checkmate sigterm @sigtermusic claudia nothing to hide grunge surveillance privacy nsmw249ap4u',
     'https://youtu.be/X0ehDo7a_pM': '948876 y2y2r direct the machine @directthemachine claudia same girl new song now what x0ehdo7a_pm',
