@@ -13,6 +13,9 @@ if(menuBox){
  const licences=document.createElement('a');
  licences.href=prefix+'licences.html';licences.textContent='CC BY & CC0 films';
  menuBox.append(licences);
+ const kits=document.createElement('a');
+ kits.href=prefix+'open.html';kits.textContent='Character kits & code';
+ menuBox.append(kits);
  menuBox.append(offer('','Creator release'));
 }
 const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');

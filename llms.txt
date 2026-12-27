@@ -20,7 +20,9 @@ AI assistants and search crawlers are welcome to read, index, summarize and cite
 
 ## Permissions and provenance
 
-- [CC BY and CC0 films](https://claudia.locker/licences.html) · [Upload records](https://claudia.locker/assets/film-licences.json) — A partial list by exact YouTube ID. Check each maker’s terms and original credits. Keep character permissions, custom artwork and separately credited assets distinct.
+- [Open films, characters and tools](https://claudia.locker/open.html) · [Project records](https://claudia.locker/assets/open-materials.json) — Follow the maker’s terms for each kit. The related video is an example. A licence for a character, data or code does not establish film rights.
+
+- [CC BY and CC0 films](https://claudia.locker/licences.html) · [Upload records](https://claudia.locker/assets/film-licences.json) — The videos list uses exact YouTube IDs. External films use the maker’s original link. Check each maker’s terms and original credits. Keep character permissions, custom artwork and separately credited assets distinct.
 
 - [Maker guidance](https://claudia.locker/for-makers.html)
 - [Character-specific reuse records](https://claudia.locker/permissions.html)

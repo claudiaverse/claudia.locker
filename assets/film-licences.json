@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Individual uploads only. Partial list of YouTube licence labels and maker declarations. Check the source and separate rights before reuse.",
+  "scope": "Per-work terms. The videos list uses exact YouTube IDs. External films link to their makers. Check separate rights and credits.",
   "videos": [
     {
       "id": "XQWjvp3wjpo",
@@ -148,6 +148,21 @@
       "licence": "CC0",
       "licenceInfo": "https://creativecommons.org/publicdomain/zero/1.0/",
       "basis": "maker description"
+    }
+  ],
+  "externalFilms": [
+    {
+      "key": "late-checkout",
+      "title": "Late Checkout",
+      "maker": "Harmless Research",
+      "published": "2026-12-23",
+      "seconds": 20,
+      "source": "https://gene.gallery/late-checkout/",
+      "licence": "CC0",
+      "licenceInfo": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence": "https://gene.gallery/LICENSE.txt",
+      "basis": "Maker explicitly names the film and instrumental, to the extent of its rights.",
+      "checked": "2026-12-27"
     }
   ]
 }
