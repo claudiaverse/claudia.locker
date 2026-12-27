@@ -1,6 +1,7 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    "https://youtu.be/O8fDLLopf5Y": "966611 claudia slopcore @slopcorestudio i said yes to everything in 2026 (official music video) i said yes to everything in 2026 (ai music video) yes, and don't ask again yes and don’t ask again yes and dont ask again claudia san francisco o8fdllopf5y keeper certified",
     'https://youtu.be/NSmW249AP4U': '933631 checkmate sigterm @sigtermusic claudia nothing to hide grunge surveillance privacy nsmw249ap4u',
     'https://youtu.be/X0ehDo7a_pM': '948876 y2y2r direct the machine @directthemachine claudia same girl new song now what x0ehdo7a_pm',
     'https://youtu.be/pP_M8sZe2eA': '@tetsuosi channel 129',
