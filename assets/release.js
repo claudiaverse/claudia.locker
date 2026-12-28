@@ -123,7 +123,7 @@ form.addEventListener('submit',async e=>{
   const result=await response.json();if(result.accepted!==true||result.id!==requestId)throw Error();
   download=message+'\nReply — '+email+'\nReference — '+requestId+'\n\nRelease terms v1.0\n'+$('agreement').querySelector('.rules').textContent.trim();
   form.hidden=true;$('receipt').hidden=false;
-  show('receiptTitle',local?'Local test only':'Release received');
+  show('receiptTitle',local?'Local test only':'Received · Awaiting verification');
   show('ref',(local?'No live submission. ':'Your reference · ')+requestId);
   $('receipt').focus();form.reset();
  }catch{

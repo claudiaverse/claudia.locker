@@ -16,13 +16,13 @@ if(menuBox){
  const kits=document.createElement('a');
  kits.href=prefix+'open.html';kits.textContent='Character kits & code';
  menuBox.append(kits);
- menuBox.append(offer('','Creator release'));
+ menuBox.append(offer('','License my content'));
 }
 const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');
 if(channel && location.pathname.includes('/creator/')){
  const path=new URL(channel.href).pathname.split('/').filter(Boolean);
  const key=path[0]?.startsWith('@')?path[0]:path[0]==='channel'?path[1]:'';
- if(key)channel.after(' · ',offer('#channel='+encodeURIComponent(decodeURIComponent(key)),'Release my channel'));
+ if(key)channel.after(' · ',offer('#channel='+encodeURIComponent(decodeURIComponent(key)),'License my content'));
 }
 const menu=document.querySelector('.more');
 if(!menu)return;

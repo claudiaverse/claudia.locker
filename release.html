@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <script defer src="assets/release-source.js"></script>
-<title>Creator release · In the mix — claudia.locker</title>
-<meta name="description" content="Let Deckwave remix selected YouTube videos or a channel. Choose the rights and copy a public description or sign privately.">
+<title>License my content · Deckwave · claudia.locker</title>
+<meta name="description" content="Choose which uploads and rights to license to Deckwave for noncommercial YouTube shows. You keep ownership.">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/launch.css"><script defer src="assets/fallback.js"></script><link rel="stylesheet" href="assets/marquee.css"><script defer src="assets/nav.js"></script><link rel="stylesheet" href="assets/release.css"><script defer src="assets/release.js"></script><link rel="stylesheet" href="/invitation.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/launch.css"><script defer src="assets/fallback.js"></script><link rel="stylesheet" href="assets/marquee.css"><script defer src="assets/nav.js"></script><link rel="stylesheet" href="assets/release.css"><script defer src="assets/release.js?v=e4087ba1bec0"></script><link rel="stylesheet" href="/invitation.css">
 </head>
 <body class="release">
 <a class="skip" href="#main">Skip to content</a>
@@ -17,21 +17,22 @@
  <a class="gchip" href="https://claudia.gallery/" rel="noopener">fan directory <span>· unofficial</span> <b>claudia.gallery ↗</b></a></header>
 <main id="main">
 <aside class="call16" aria-label="Open invitation"><a href="/join/"><b><i></i> Open invitation</b><strong>Bringing a character to the Locker?</strong><span>Choose how to share ↗</span></a></aside>
-<p class="rl-note">This release covers only the Deckwave shows you choose. <a href="/join/#world">Open original character writing for everyone</a> or <a href="/request.html#pitch">pitch a new portrayal</a>.</p>
+<p class="rl-note">Looking to share a character instead? <a href="/join/#world">Open original character writing for everyone</a> or <a href="/request.html#pitch">pitch a new portrayal</a>.</p>
 <section class="rl-hero">
-<div><p class="rl-cap"><a href="for-makers.html">For makers</a>　/　Creator release</p>
-<h1>In the <em>mix.</em></h1>
-<p class="rl-intro">Let Deckwave cut your footage into a chorus, bring your bassline under another artist, or play the whole video. You pick what’s in.</p>
+<div><p class="rl-cap"><a href="for-makers.html">For makers</a>　/　License my content</p>
+<h1>Your <em>licence</em></h1>
+<p class="rl-intro">Choose what Deckwave may use in its noncommercial YouTube shows. You keep ownership. Opening this form grants no permission.</p>
 </div>
 <div class="cassette" aria-hidden="true"><div class="paper-strip"><b>A</b><i id="tape">Claudia Takeouts</i><span>STEREO</span></div><div class="spool"><i></i><div></div><i></i></div><div class="tapefoot">D E C K W A V E　 /　 C R E A T O R　 M I X</div></div>
 </section>
-<nav aria-label="Release options" class="rl-bar"><a href="#scope">Choose material ↓</a><a href="#youtube">YouTube wording ↓</a><a href="release-v1.html">Read the terms ↗</a></nav>
+<nav aria-label="Licensing options" class="rl-bar"><a href="#scope">Choose material ↓</a><a href="#youtube">YouTube wording ↓</a><a href="#private">Sign privately ↓</a><a href="release-v1.html">Read the terms ↗</a></nav>
 <noscript><p>Enable JavaScript to build your release. The <a href="release-v1.html">terms and YouTube instructions</a> are also available as plain text on a separate page.</p></noscript>
 <form id="release" method="post" action="release.html" autocomplete="off">
 <fieldset id="inputs" disabled>
 <div class="rl-grid"><div class="rl-left">
 <section id="scope" class="rl-step"><h2><span>01</span> Pick the material</h2>
-<div class="rl-tabs" role="group" aria-label="What should this cover?"><button type="button" id="single" aria-pressed="true">One or more videos</button><button type="button" id="entire" aria-pressed="false">Entire channel</button></div>
+<p class="help"><strong>Who can give permission?</strong> The rights holder or an authorized representative. Before using your work, we check who controls the channel and who can license each part.</p>
+<div class="rl-tabs" role="group" aria-label="What should this cover?"><button type="button" id="single" aria-pressed="true">Selected videos</button><button type="button" id="entire" aria-pressed="false">Whole channel</button></div>
 <div id="specific">
 <label for="videos">YouTube links or video IDs</label>
 <textarea id="videos" rows="3" maxlength="12000" placeholder="Paste a video or Short link, one per line" spellcheck="false"></textarea>
@@ -41,15 +42,16 @@
 </div>
 <div id="broad" hidden>
 <label for="channel">YouTube channel link, channel ID or @handle</label>
-<input id="channel" maxlength="180" placeholder="@YourChannel" spellcheck="false" autocapitalize="off">
-<p class="help">All public uploads on this channel through <span id="today"></span> UTC, including Shorts and work outside the Claudia scene. List exceptions below.</p>
+<input id="channel" aria-describedby="channelCheck" maxlength="180" placeholder="@YourChannel" spellcheck="false" autocapitalize="off">
+<p class="help" id="channelCheck"><strong>A channel link identifies the channel. It doesn’t verify who you are.</strong></p>
+<p class="help">This covers public uploads through <span id="today"></span> UTC, including Shorts and work outside the Claudia scene. List exceptions below. Future uploads are excluded unless you opt in.</p>
 <label class="tick"><input type="checkbox" id="future"><span>Also include future public uploads<small>Only for uploads where I control the same rights.</small></span></label>
 </div>
 <p class="problem" id="scopeError" role="status"></p>
 <label for="credit">How should we credit you?</label><input id="credit" placeholder="Public artist or channel name" maxlength="90">
 </section>
-<section class="rl-step"><h2><span>02</span> Set the mix</h2>
-<p class="help">Choose every part you can license. We check collaborators, samples, performances and label restrictions separately.</p>
+<section class="rl-step"><h2><span>02</span> Choose the rights</h2>
+<p class="help">Select only the parts you have permission to license. We check collaborators, samples, performances and label restrictions separately.</p>
 <div class="rl-tracks">
 <label class="tick"><input id="footage" type="checkbox"><span>Picture<small>Footage and stills</small></span></label>
 <label class="tick"><input id="song" type="checkbox"><span>Song<small>Music and sung lyrics</small></span></label>
@@ -66,9 +68,9 @@
 <label class="tick"><input id="preview" type="checkbox"><span>Send me each cut for written approval before release</span></label>
 <label for="limits">Exclusions and limits <small>Optional · public if you paste the wording on YouTube</small></label>
 <textarea id="limits" maxlength="420" rows="2" placeholder="Example — Exclude the cover of Blue Moon. Use only the first verse of Track 2."></textarea>
-<p class="help">Use titles or IDs. Leave personal information out. If the rights differ by video, make separate releases.</p>
+<p class="help">Use titles or IDs. Leave personal information out. If the rights differ by video, use a separate form for each set of rights.</p>
 </section>
-<section class="rl-step" id="confirm"><h2><span>03</span> Review your release</h2>
+<section class="rl-step" id="confirm"><h2><span>03</span> Review your licence</h2>
 <p>For noncommercial episodes on <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave</a>. You keep ownership. We credit you on screen and link the originals. No AI training or commercial licence.</p>
 <p>You can withdraw permission for new uses. Existing episodes made within the grant can stay online. <a href="request.html">Report a problem or withdraw privately.</a></p>
 <details id="agreement"><summary>Full terms · version 1.0</summary><div class="rules">
@@ -86,7 +88,7 @@
 <label class="tick affirm"><input type="checkbox" id="agree"><span>I control the selected rights or can grant them for the owner. I’ve checked the scope and agree to the <a target="_blank" rel="noopener" href="release-v1.html">v1.0 terms</a>.</span></label>
 </section>
 <section class="rl-step" id="youtube"><h2><span>A</span> Use a YouTube description</h2>
-<p>Or <a href="#private">sign and send privately</a>. Either route uses the choices above.</p>
+<p>Copying the text grants no permission. To grant permission, publish it on your channel or <a href="#private">sign and send privately</a>.</p>
 <ol class="directions">
 <li>Choose your material and rights above and check the terms. Use a public artist name. Review every word, including any exclusions, before copying.</li>
 <li>Open <a href="https://studio.youtube.com/" rel="noopener" target="_blank">YouTube Studio</a> → <b>Content</b> → the video → <b>Description</b>. Paste the statement below your existing credits and <b>Save</b>. For several IDs, use it on each listed video. For a whole channel, use one public upload on that channel and keep the channel scope in the text.</li>
@@ -100,22 +102,23 @@
 <p class="outcome" id="copyStatus" role="status"></p>
 </section>
 <section class="rl-step" id="private"><h2><span>B</span> Sign and send privately</h2>
-<p>Only this route asks for contact details. We keep the release in the directory team’s private Cloudflare inbox. Your email, role and signature never go into the public wording.</p>
+<p>Your signature records your permission. A typed name and email alone don’t prove you can license the work. We may ask you to confirm through the channel or a known contact.</p>
 <label for="email">Reply email</label><input type="email" maxlength="254" autocomplete="email" id="email" placeholder="For verification or a preview">
 <label for="role">Your role</label><select id="role"><option value="">Choose a role</option><option>Rights holder</option><option>Authorized representative</option></select>
 <label for="signer">Typed signature</label><input id="signer" maxlength="100" placeholder="Your name">
 <label class="tick"><input type="checkbox" id="sign"><span>My typed name is my signature. I intend to grant the permissions shown above.</span></label>
-<button type="submit" id="send" class="rl-cta">Send private release</button><p id="sent" class="outcome" tabindex="-1" role="status"></p>
-<p class="help">We verify who controls the work before relying on a release. Sending this form does not change a public locker record or publish anything.</p>
+<p class="help">Your email, role and signature go to our private Cloudflare inbox. Nothing is posted to YouTube or added to your public Locker.</p>
+<button type="submit" id="send" class="rl-cta">Sign and send privately</button><p id="sent" class="outcome" tabindex="-1" role="status"></p>
+<p class="help">After you send, we check your authority before using the work.</p>
 </section>
 </div>
-<aside class="slip"><div class="slip-head"><b>Your release</b><span>V1.0</span></div>
+<aside class="slip"><div class="slip-head"><b>Your licence</b><span>V1.0</span></div>
 <dl><dt>Material</dt><dd id="material">Choose a video or channel</dd><dt>Credit</dt><dd id="who">—</dd><dt>Rights</dt><dd id="layers">None selected</dd><dt>Productions</dt><dd id="projects">None selected</dd><dt>Use</dt><dd id="extent">Excerpts only</dd><dt>Review</dt><dd id="review">No preview requested</dd><dt id="limhead" hidden>Limits</dt><dd id="limshow" hidden></dd></dl>
 <div class="stub"><span>DECKWAVE</span><b>▶</b><span>NONCOMMERCIAL</span></div>
 <a href="#confirm">Review &amp; share ↓</a></aside>
 </div>
 </fieldset></form>
-<section id="receipt" hidden tabindex="-1" class="rl-step"><p class="rl-cap">Private inbox</p><h2 id="receiptTitle">Release received</h2><p id="ref"></p><button type="button" class="rl-cta" id="save">Save your signed copy</button><p>Keep your reference. For changes or withdrawal, use <a href="request.html">private requests</a>. We’ll check your rights before using the material.</p><a href="release.html">Start a separate release</a></section>
+<section id="receipt" hidden tabindex="-1" class="rl-step"><p class="rl-cap">Private inbox</p><h2 id="receiptTitle">Received · Awaiting verification</h2><p id="ref"></p><button type="button" class="rl-cta" id="save">Save your signed copy</button><p>This receipt confirms delivery only. We still need to verify your authority before using the work. Keep your reference for <a href="request.html">changes or withdrawal</a>.</p><a href="release.html">Start another licence</a></section>
 
 </main>
 <footer class="site-foot">
