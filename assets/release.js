@@ -63,6 +63,7 @@ function render(){
  }
  show('warnings',s.warn);
  $('notice').value=s.statement;
+ show('privateNotice',s.statement||'Complete steps 1 and 2 to preview your statement.');
  $('copy').disabled=!!s.warn||!$('agree').checked;
  $('agree').disabled=!!s.warn;
  $('send').disabled=pending||!!s.warn||!$('agree').checked;
@@ -81,7 +82,26 @@ function changeMode(mode){
 }
 $('entire').onclick=()=>changeMode(true);
 $('single').onclick=()=>changeMode(false);
-form.addEventListener('input',edit);
+function showMethod(){
+ const byLink=$('viaYouTube').checked, bySignature=$('viaPrivate').checked;
+ $('youtube').hidden=$('youtube').disabled=!byLink;
+ $('private').hidden=$('private').disabled=!bySignature;
+ if(!bySignature)$('sign').checked=false;
+}
+form.addEventListener('input',event=>{
+ if(event.target.name==='delivery')showMethod();
+ else edit(event);
+});
+// Keep direct links to the original two sections working.
+function openMethodLink(){
+ if(pending||form.hidden)return;
+ const hash=location.hash;
+ if(hash!=='#youtube'&&hash!=='#private')return;
+ $(hash==='#youtube'?'viaYouTube':'viaPrivate').checked=true;
+ showMethod();
+ $('method').scrollIntoView();
+}
+window.addEventListener('hashchange',openMethodLink);
 // Never let Enter in a public field act as a private signature.
 form.addEventListener('keydown',event=>{
  if(event.key==='Enter'&&event.target.matches('input'))event.preventDefault();
@@ -91,7 +111,7 @@ function checkDate(){
  date=today();edit();show('warnings','The UTC date changed. Please check the scope again.');return false;
 }
 $('copy').onclick=async()=>{
- if(!checkDate())return;
+ if(!$('viaYouTube').checked||!checkDate())return;
  const s=render();if(s.warn||!$('agree').checked)return;
  try{await navigator.clipboard.writeText(s.statement);show('copyStatus','Copied. Paste into the YouTube description, save and send us the link. Nothing was posted here.')}
  catch{$('notice').focus();$('notice').select();show('copyStatus','Text selected. Choose Copy on your device.')}
@@ -106,7 +126,7 @@ async function receiver(){
  return config.endpoint;
 }
 form.addEventListener('submit',async e=>{
- e.preventDefault();if(pending||!checkDate())return;
+ e.preventDefault();if(pending||!$('viaPrivate').checked||!checkDate())return;
  const s=render(),email=clean('email'),role=clean('role'),signer=clean('signer');
  if(s.warn||!$('agree').checked)return error(s.warn||'Confirm your rights and the terms above.');
  if(!email||!$('email').checkValidity()||!role||!signer||!$('sign').checked)return error('Add your reply email, role and typed name, then confirm your signature.');
@@ -142,4 +162,6 @@ if(video(id))$('videos').value=video(id);
 else if(channel(account)){whole=true;$('channel').value=account}
 else if(account.startsWith('channel/')&&channel('/'+account)){whole=true;$('channel').value='https://www.youtube.com/'+account}
 render();
+showMethod();
+openMethodLink();
 })();

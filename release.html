@@ -8,7 +8,7 @@
 <title>License my content · Deckwave · claudia.locker</title>
 <meta name="description" content="Choose which uploads and rights to license to Deckwave for noncommercial YouTube shows. You keep ownership.">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/launch.css"><script defer src="assets/fallback.js"></script><link rel="stylesheet" href="assets/marquee.css"><script defer src="assets/nav.js"></script><link rel="stylesheet" href="assets/release.css"><script defer src="assets/release.js?v=e4087ba1bec0"></script><link rel="stylesheet" href="/invitation.css">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/launch.css"><script defer src="assets/fallback.js"></script><link rel="stylesheet" href="assets/marquee.css"><script defer src="assets/nav.js"></script><link rel="stylesheet" href="assets/release.css?v=7a00b29e68d9"><script defer src="assets/release.js?v=68ce0c8aa015"></script><link rel="stylesheet" href="/invitation.css">
 </head>
 <body class="release">
 <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +25,7 @@
 </div>
 <div class="cassette" aria-hidden="true"><div class="paper-strip"><b>A</b><i id="tape">Claudia Takeouts</i><span>STEREO</span></div><div class="spool"><i></i><div></div><i></i></div><div class="tapefoot">D E C K W A V E　 /　 C R E A T O R　 M I X</div></div>
 </section>
-<nav aria-label="Licensing options" class="rl-bar"><a href="#scope">Choose material ↓</a><a href="#youtube">YouTube wording ↓</a><a href="#private">Sign privately ↓</a><a href="release-v1.html">Read the terms ↗</a></nav>
+<nav aria-label="Licensing options" class="rl-bar"><a href="#scope">Choose material ↓</a><a href="#method">Public or private? ↓</a><a href="release-v1.html">Read the terms ↗</a></nav>
 <noscript><p>Enable JavaScript to build your release. The <a href="release-v1.html">terms and YouTube instructions</a> are also available as plain text on a separate page.</p></noscript>
 <form id="release" method="post" action="release.html" autocomplete="off">
 <fieldset id="inputs" disabled>
@@ -71,7 +71,7 @@
 <p class="help">Use titles or IDs. Leave personal information out. If the rights differ by video, use a separate form for each set of rights.</p>
 </section>
 <section class="rl-step" id="confirm"><h2><span>03</span> Review your licence</h2>
-<p>For noncommercial episodes on <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave</a>. You keep ownership. We credit you on screen and link the originals. No AI training or commercial licence.</p>
+<p>For noncommercial episodes on <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave</a>. You keep ownership. We credit you on screen and link the originals. This licence gives Deckwave no permission to train AI models or use your work commercially.</p>
 <p>You can withdraw permission for new uses. Existing episodes made within the grant can stay online. <a href="request.html">Report a problem or withdraw privately.</a></p>
 <details id="agreement"><summary>Full terms · version 1.0</summary><div class="rules">
 <p><b>Who and where.</b> The creator gives the operator of <a href="https://www.youtube.com/@deckwave-app" rel="noopener">Deckwave (@deckwave-app)</a> worldwide, nonexclusive, no-fee permission to edit, reproduce, publish and stream the selected material in the selected noncommercial YouTube productions. Claudia Takeouts covers current and future themed mixes. THE EAR is a separate anthology. Only productions named in the grant are included.</p>
@@ -87,8 +87,16 @@
 <p class="rl-note" id="warnings" role="status"></p>
 <label class="tick affirm"><input type="checkbox" id="agree"><span>I control the selected rights or can grant them for the owner. I’ve checked the scope and agree to the <a target="_blank" rel="noopener" href="release-v1.html">v1.0 terms</a>.</span></label>
 </section>
-<section class="rl-step" id="youtube"><h2><span>A</span> Use a YouTube description</h2>
-<p>Copying the text grants no permission. To grant permission, publish it on your channel or <a href="#private">sign and send privately</a>.</p>
+<section class="rl-step" id="method"><h2 id="methodTitle"><span>04</span> Choose one way to give permission</h2>
+<p id="methodHelp">Either option uses the same licence. You only need to do one.</p>
+<div class="rl-methods" role="radiogroup" aria-labelledby="methodTitle" aria-describedby="methodHelp">
+<label class="tick"><input type="radio" name="delivery" value="youtube" id="viaYouTube" aria-controls="youtube"><span>A · Publish on YouTube<small>Put the statement in your video description, then send us the link.</small></span></label>
+<span class="either" aria-hidden="true">OR</span>
+<label class="tick"><input type="radio" name="delivery" value="private" id="viaPrivate" aria-controls="private"><span>B · Sign privately<small>Sign this form and send it to us. No public post required.</small></span></label>
+</div>
+<fieldset id="youtube" hidden disabled>
+<h3>Publish the statement and send the link</h3>
+<p>Copying the text alone grants no permission. You can skip the private signature.</p>
 <ol class="directions">
 <li>Choose your material and rights above and check the terms. Use a public artist name. Review every word, including any exclusions, before copying.</li>
 <li>Open <a href="https://studio.youtube.com/" rel="noopener" target="_blank">YouTube Studio</a> → <b>Content</b> → the video → <b>Description</b>. Paste the statement below your existing credits and <b>Save</b>. For several IDs, use it on each listed video. For a whole channel, use one public upload on that channel and keep the channel scope in the text.</li>
@@ -100,8 +108,10 @@
 <textarea rows="8" id="notice" readonly placeholder="Select your material, rights and production above."></textarea>
 <button type="button" id="copy" class="rl-cta">Copy for YouTube</button>
 <p class="outcome" id="copyStatus" role="status"></p>
-</section>
-<section class="rl-step" id="private"><h2><span>B</span> Sign and send privately</h2>
+</fieldset>
+<fieldset id="private" hidden disabled>
+<h3>Sign and send privately</h3>
+<details><summary>Review the statement you’ll sign</summary><p id="privateNotice"></p></details>
 <p>Your signature records your permission. A typed name and email alone don’t prove you can license the work. We may ask you to confirm through the channel or a known contact.</p>
 <label for="email">Reply email</label><input type="email" maxlength="254" autocomplete="email" id="email" placeholder="For verification or a preview">
 <label for="role">Your role</label><select id="role"><option value="">Choose a role</option><option>Rights holder</option><option>Authorized representative</option></select>
@@ -110,6 +120,7 @@
 <p class="help">Your email, role and signature go to our private Cloudflare inbox. Nothing is posted to YouTube or added to your public Locker.</p>
 <button type="submit" id="send" class="rl-cta">Sign and send privately</button><p id="sent" class="outcome" tabindex="-1" role="status"></p>
 <p class="help">After you send, we check your authority before using the work.</p>
+</fieldset>
 </section>
 </div>
 <aside class="slip"><div class="slip-head"><b>Your licence</b><span>V1.0</span></div>
