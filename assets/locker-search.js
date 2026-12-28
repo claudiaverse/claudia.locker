@@ -1,6 +1,9 @@
 /* One spelling and ranking policy for both the front desk and the wall. */
 const LockerSearch = (() => {
   const aliases = {
+    "https://youtu.be/KTgg4lqzu7c": "981730 halia pushstudioai @pushstudioai push studio ai who's training who who’s training who whos training who attention ktgg4lqzu7c film",
+    "https://youtu.be/bzgip-ZvxWw": "981730 halia pushstudioai @pushstudioai push studio ai who's training who who’s training who whos training who attention bzgip-zvxww short",
+    "https://youtu.be/2miIkO1nM0Y": "981730 halia pushstudioai @pushstudioai push studio ai who's training who who’s training who whos training who attention 2miiko1nm0y short",
     "https://youtu.be/EHCp-8qASkc": "scream test. nobody screamed. ☕ dyrgrip gs @dyrgrip ava 914158 ehcp-8qaskc back in ten short",
     "https://youtu.be/1ldB99NaWaQ": "get out of bed, get off my prod 🛏️ dyrgrip gs @dyrgrip ava 914158 1ldb99nawaq not your homelab short",
     "https://youtu.be/MoZQjhHQtAI": "dyrgrip gs - not your homelab dyrgrip gs @dyrgrip ava 914158 mozqjhhqtai music video",
