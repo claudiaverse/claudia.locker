@@ -20,7 +20,7 @@
 .r-foot{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 22px;font:normal .84rem/1.5 var(--mono);margin-top:1.2em;color:var(--dim)}
 .r-index{max-width:1160px;margin:auto}
 .r-over{color:var(--sodium);margin:1.2rem 0 .5em}
-.r-index h1{font:900 clamp(2.5rem,7vw,5.1rem)/1 var(--stencil);text-transform:uppercase;margin:0;letter-spacing:-.04em}
+.r-index h1{font:400 clamp(min(2.5rem,9.6vw),7vw,5.1rem)/1.1 var(--stencil);text-transform:uppercase;margin:0;letter-spacing:.045em;word-spacing:.08em}
 .r-index .r-lede{font-size:1.02rem;max-width:760px;color:var(--dim);margin:.9rem 0 1.2rem}
 .r-filters{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
 .r-filters button{padding:9px 12px;border:1px solid #52594e;background:#1b1f1c;color:var(--ink);cursor:pointer;border-radius:3px}
