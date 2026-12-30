@@ -72,7 +72,7 @@
    if(!modal){
      modal=document.createElement('dialog');
      modal.className='watch-tv';modal.setAttribute('aria-labelledby','tv-title');
-     modal.innerHTML='<div class="tv-bar"><div><b>CLAUDIA<span>VERSE</span> <i>TV</i></b><strong id="tv-title"></strong></div><button type="button" aria-label="Close player">Close ✕</button></div><div class="tv-picture"></div><div class="tv-links"></div>';
+     modal.innerHTML='<div class="tv-bar"><div><b>CLAUDIA<span>VERSE</span> <i>TV</i></b><strong id="tv-title"></strong></div><button type="button" aria-label="Close player">Close ✕</button></div><div class="tv-picture"></div><div class="tv-links"></div><div class="aw-slot" hidden></div>';
      const box=modal;
      box.querySelector('button').onclick=()=>box.close();
      box.addEventListener('click',event=>{if(event.target===box)box.close()});
@@ -93,6 +93,7 @@
      links.append(button(other,episodes[other][0],episodes[other][0]));
    }
    modal.querySelector('button').focus({preventScroll:true});
+   window.AstraWindow?.show(modal.querySelector('.aw-slot'), id, title);
    tv.tune(modal.querySelector('.tv-picture'),id,title);
  });
 })();
