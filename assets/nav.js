@@ -1,8 +1,7 @@
 (()=>{
-// Only public YouTube identifiers are carried over to the release builder.
-const prefix=document.querySelector('a.brand')?.getAttribute('href')?.startsWith('../')?'../':'';
-function offer(href,label){
- const link=document.createElement('a');link.href=prefix+'release.html'+href;link.textContent=label;
+const prefix=location.pathname.includes('/creator/')||document.querySelector('a.brand')?.getAttribute('href')?.startsWith('../')?'../':'';
+function linkTo(path,label){
+ const link=document.createElement('a');link.href=prefix+path;link.textContent=label;
  return link;
 }
 const menuBox=document.querySelector('.more div');
@@ -16,13 +15,24 @@ if(menuBox){
  const kits=document.createElement('a');
  kits.href=prefix+'open.html';kits.textContent='Character kits & code';
  menuBox.append(kits);
- menuBox.append(offer('','License my content'));
+ menuBox.append(linkTo('release.html','Licensing options'));
 }
-const channel=document.querySelector('.sheet-head .by a[href*="youtube.com/"]');
-if(channel && location.pathname.includes('/creator/')){
- const path=new URL(channel.href).pathname.split('/').filter(Boolean);
- const key=path[0]?.startsWith('@')?path[0]:path[0]==='channel'?path[1]:'';
- if(key)channel.after(' · ',offer('#channel='+encodeURIComponent(decodeURIComponent(key)),'License my content'));
+// A public byline is neither a verified claim nor a licence.
+const creator=location.pathname.match(/\/creator\/([a-z0-9-]+)\.html$/);
+const header=document.querySelector('.sheet-head,main .directory h1 + p');
+if(creator&&header){
+ const box=document.createElement('aside');
+ box.className='maker-options';
+ box.setAttribute('aria-label','For the creator');
+ const question=document.createElement('strong');
+ question.textContent='Is this you?';
+ const actions=document.createElement('span');
+ actions.append(linkTo('request.html?claim='+creator[1],'Claim your page'),
+  ' or ',linkTo('release.html','license your content'),'.');
+ const note=document.createElement('small');
+ note.textContent='Claiming your page gives us no permission to reuse your work.';
+ box.append(question,actions,note);
+ header.after(box);
 }
 const menu=document.querySelector('.more');
 if(!menu)return;

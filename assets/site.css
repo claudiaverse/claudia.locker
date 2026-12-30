@@ -395,3 +395,15 @@ tr.traits-row td { padding-top: 0; border-top: 0; }
 .wk-b:focus { outline: none; } .wk-b:focus .wk-hit { stroke: var(--ink); stroke-width: 1; }
 .wk-base { stroke: var(--faint); stroke-width: 1; }
 .wk-lab { fill: var(--dim); font: 11px var(--mono); }
+
+/* Keep the directory's invitation separate from the creator's own byline. */
+.maker-options {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .75rem;
+  margin: 1rem 0 1.5rem; padding: .8rem 1rem;
+  background: var(--bg2); border: 1px solid var(--gun-d); border-left: 3px solid var(--olive);
+  font: 400 .95rem/1.55 var(--body); color: var(--ink);
+}
+.maker-options strong { font-weight: 700; }
+.maker-options a { display: inline-block; color: var(--crt); text-underline-offset: .2em; }
+.maker-options a:hover { color: var(--ink); }
+.maker-options small { flex-basis: 100%; font-size: .875rem; color: var(--dim); }
